@@ -2,7 +2,7 @@
 
 AWS publishes a price list for every service and keeps the old versions online. This project loads every version for seven data services, keeps the full history in Apache Iceberg tables, and writes one page a week that says what got cheaper or dearer, what is new and what is gone.
 
-The page is [docs/index.html](docs/index.html). It covers Glue, Athena, MWAA, Step Functions, Redshift, S3 and CloudWatch in US East (N. Virginia).
+[See the latest page](https://shivamdobariya08.github.io/aws-price-history/). It covers Glue, Athena, MWAA, Step Functions, Redshift, S3 and CloudWatch in US East (N. Virginia).
 
 ## Run it
 
@@ -27,7 +27,7 @@ The first run downloads everything. Later runs only fetch versions that are new.
 | New items | 560 |
 | Items that left the list or lost a contract option | 26 |
 | Same item under a new ID or label, not counted | 22 |
-| First run, from an empty folder | 19 to 32 s, most of it downloading 40 MB |
+| First run, with 40 MB to download | 6 s on GitHub's machine, 19 to 32 s on a laptop |
 | Later run with nothing new | 3 to 5 s |
 
 Prices of existing items rarely move, so the new items matter more. Glue's ETL job price has been $0.44 per DPU-hour in all 42 versions since August 2017. In October 2026 Glue 6.0 jobs arrived as a separate item at $0.308, and in November a Graviton one at $0.277. A tracker that only follows existing prices shows nothing for Glue.
@@ -65,9 +65,9 @@ for row in glue.to_arrow().to_pylist():
 
 ## The weekly run
 
-[weekly.yml](.github/workflows/weekly.yml) is a GitHub Actions job. Every Monday it runs the tests, rebuilds the page, commits it and publishes it with GitHub Pages. If a test or the run fails, last week's page stays up. To switch publishing on, open Settings > Pages and set the source to "GitHub Actions".
+[weekly.yml](.github/workflows/weekly.yml) is a GitHub Actions job. Every Monday it runs the tests, loads everything again on an empty machine, commits the new page and publishes it with GitHub Pages. That takes about a minute. If a test or the run fails, last week's page stays up.
 
-It has not run on GitHub yet. Its commands were run on Ubuntu 24.04, with a local repository in place of GitHub.
+In a fork, turn on Actions, then open Settings > Pages and set the source to "GitHub Actions".
 
 ## How it was checked
 

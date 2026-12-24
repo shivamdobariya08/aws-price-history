@@ -20,6 +20,6 @@
 
 **SQLite as the Iceberg catalog.** It is one file and nothing has to be running. Several writers at once would need a real catalog, such as Glue.
 
-**The weekly job starts from nothing.** AWS keeps every version online, so loading all of them again takes about half a minute and needs no storage, no AWS account and no secrets. Rejected: keeping the tables in GitHub's cache, which drops anything unused for 7 days, and keeping them in S3, which needs an account and credentials.
+**The weekly job starts from nothing.** AWS keeps every version online, so loading all of them again takes 6 seconds on GitHub's machine and needs no storage, no AWS account and no secrets. Rejected: keeping the tables in GitHub's cache, which drops anything unused for 7 days, and keeping them in S3, which needs an account and credentials.
 
 **The weekly job commits the page as well as publishing it.** Every past page stays in the Git history, and the repository always shows the latest one. The price is that the job needs write access to the repository.
