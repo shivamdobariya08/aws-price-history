@@ -1,0 +1,89 @@
+{
+ "formatVersion": "v1.0",
+ "disclaimer": "This pricing list is for informational purposes only. All prices are subject to the additional terms included in the pricing pages on http://aws.amazon.com. All Free Tier prices are also subject to the terms included at https://aws.amazon.com/free/",
+ "offerCode": "AmazonCloudWatch",
+ "version": "20261217171758",
+ "publicationDate": "2026-12-17T17:17:58Z",
+ "products": {
+  "JRHJQ2UMPUB5K73A": {
+   "sku": "JRHJQ2UMPUB5K73A",
+   "productFamily": "Storage Snapshot",
+   "attributes": {
+    "servicecode": "AmazonCloudWatch",
+    "location": "US East (N. Virginia)",
+    "locationType": "AWS Region",
+    "storageMedia": "Amazon S3",
+    "group": "Amazon CloudWatch Standard Storage pricing legacy",
+    "groupDescription": "Amazon CloudWatch Logs Storage Legacy version",
+    "usagetype": "TimedStorage-ByteHrs",
+    "operation": "",
+    "regionCode": "us-east-1",
+    "servicename": "AmazonCloudWatch",
+    "version": "Legacy"
+   }
+  },
+  "6K9ADYQAHV5KX9KZ": {
+   "sku": "6K9ADYQAHV5KX9KZ",
+   "productFamily": "Storage Snapshot",
+   "attributes": {
+    "servicecode": "AmazonCloudWatch",
+    "location": "US East (N. Virginia)",
+    "locationType": "AWS Region",
+    "storageMedia": "Amazon S3",
+    "group": "Amazon CloudWatch Standard Storage pricing current",
+    "groupDescription": "Amazon CloudWatch Logs Storage Current version",
+    "usagetype": "USE1-TimedStorage-ByteHrs",
+    "operation": "",
+    "regionCode": "us-east-1",
+    "servicename": "AmazonCloudWatch",
+    "version": "Current"
+   }
+  }
+ },
+ "terms": {
+  "OnDemand": {
+   "6K9ADYQAHV5KX9KZ": {
+    "6K9ADYQAHV5KX9KZ.JRTCKXETXF": {
+     "offerTermCode": "JRTCKXETXF",
+     "sku": "6K9ADYQAHV5KX9KZ",
+     "effectiveDate": "2026-12-01T00:00:00Z",
+     "priceDimensions": {
+      "6K9ADYQAHV5KX9KZ.JRTCKXETXF.6YS6EN2CT7": {
+       "rateCode": "6K9ADYQAHV5KX9KZ.JRTCKXETXF.6YS6EN2CT7",
+       "description": "$0.03 per GB-mo of log storage - US East (Northern Virginia)",
+       "beginRange": "0",
+       "endRange": "Inf",
+       "unit": "GB-Mo",
+       "pricePerUnit": {
+        "USD": "0.0300000000"
+       },
+       "appliesTo": []
+      }
+     },
+     "termAttributes": {}
+    }
+   },
+   "JRHJQ2UMPUB5K73A": {
+    "JRHJQ2UMPUB5K73A.JRTCKXETXF": {
+     "offerTermCode": "JRTCKXETXF",
+     "sku": "JRHJQ2UMPUB5K73A",
+     "effectiveDate": "2026-12-01T00:00:00Z",
+     "priceDimensions": {
+      "JRHJQ2UMPUB5K73A.JRTCKXETXF.6YS6EN2CT7": {
+       "rateCode": "JRHJQ2UMPUB5K73A.JRTCKXETXF.6YS6EN2CT7",
+       "description": "$0.03 per GB-mo of log storage - US East (Northern Virginia)",
+       "beginRange": "0",
+       "endRange": "Inf",
+       "unit": "GB-Mo",
+       "pricePerUnit": {
+        "USD": "0.0300000000"
+       },
+       "appliesTo": []
+      }
+     },
+     "termAttributes": {}
+    }
+   }
+  }
+ }
+}

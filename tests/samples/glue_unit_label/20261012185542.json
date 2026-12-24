@@ -1,0 +1,48 @@
+{
+ "formatVersion": "v1.0",
+ "disclaimer": "This pricing list is for informational purposes only. All prices are subject to the additional terms included in the pricing pages on http://aws.amazon.com. All Free Tier prices are also subject to the terms included at https://aws.amazon.com/free/",
+ "offerCode": "AWSGlue",
+ "version": "20261012185542",
+ "publicationDate": "2026-10-12T18:55:42Z",
+ "products": {
+  "6U8277P9JJQCTRKQ": {
+   "sku": "6U8277P9JJQCTRKQ",
+   "productFamily": "AWS Glue",
+   "attributes": {
+    "servicecode": "AWSGlue",
+    "location": "US East (N. Virginia)",
+    "locationType": "AWS Region",
+    "group": "ETL Memory-Optimized Job Run Glue 6.0+",
+    "usagetype": "USE1-ETL-M-DPU-Hour-Gen2",
+    "operation": "Jobrun",
+    "regionCode": "us-east-1",
+    "servicename": "AWS Glue"
+   }
+  }
+ },
+ "terms": {
+  "OnDemand": {
+   "6U8277P9JJQCTRKQ": {
+    "6U8277P9JJQCTRKQ.JRTCKXETXF": {
+     "offerTermCode": "JRTCKXETXF",
+     "sku": "6U8277P9JJQCTRKQ",
+     "effectiveDate": "2026-10-01T00:00:00Z",
+     "priceDimensions": {
+      "6U8277P9JJQCTRKQ.JRTCKXETXF.6YS6EN2CT7": {
+       "rateCode": "6U8277P9JJQCTRKQ.JRTCKXETXF.6YS6EN2CT7",
+       "description": "$0.364 per Data Processing Unit-Hour for AWS Glue ETL Memory-Optimized Job Run Glue 6.0+",
+       "beginRange": "0",
+       "endRange": "Inf",
+       "unit": "DPU-Hour",
+       "pricePerUnit": {
+        "USD": "0.3640000000"
+       },
+       "appliesTo": []
+      }
+     },
+     "termAttributes": {}
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,221 @@
+<!doctype html>
+{% macro what(line, rows=1) %}
+<th scope="row"{% if rows > 1 %} rowspan="{{ rows }}"{% endif %}>
+  <span class="title">{{ line.title }}</span>
+  <code>{{ line.code }}</code>
+  {% for note in line.notes %}
+  <span class="note">{{ note }}</span>
+  {% endfor %}
+</th>
+{% endmacro %}
+
+{% macro moves_table(lines) %}
+<table>
+  <thead>
+    <tr>
+      <th scope="col">What, in AWS's words</th>
+      <th scope="col">Before</th>
+      <th scope="col">After</th>
+      <th scope="col" class="percent">Change</th>
+    </tr>
+  </thead>
+  {% for line in lines %}
+  <tbody>
+    {% for move in line.moves %}
+    <tr>
+      {% if loop.first %}
+      {{ what(line, line.moves | length) }}
+      {% endif %}
+      <td>{% if move.usage %}<span class="usage">{{ move.usage }}</span>{% endif %}<span data-label="Before">{{ move.before }}</span></td>
+      <td><span data-label="After">{{ move.after }}</span></td>
+      <td class="percent {{ line.kind.value }}">{{ move.percent }}</td>
+    </tr>
+    {% endfor %}
+  </tbody>
+  {% endfor %}
+</table>
+{% endmacro %}
+
+{% macro price_table(lines, label) %}
+<table>
+  <thead>
+    <tr><th scope="col">What, in AWS's words</th><th scope="col">{{ label }}</th></tr>
+  </thead>
+  {% for line in lines %}
+  <tbody>
+    <tr>
+      {{ what(line) }}
+      <td>{% for price in line.prices %}<div>{{ price }}</div>{% endfor %}</td>
+    </tr>
+  </tbody>
+  {% endfor %}
+</table>
+{% endmacro %}
+
+{% macro publication(entry, headings=True) %}
+<section>
+  <h3>{{ entry.service }}, {{ entry.published }}</h3>
+  <p class="note">{{ entry.applies_from }}
+    AWS's own files: <a href="{{ entry.before_url }}">before</a>, <a href="{{ entry.after_url }}">after</a>.</p>
+  {% for heading, lines in entry.groups %}
+  {% if headings %}
+  <h4>{{ heading }}</h4>
+  {% endif %}
+  {% if lines[0].moves %}
+  {{ moves_table(lines) }}
+  {% else %}
+  {{ price_table(lines, "Last price" if heading == "Removed" else "Price") }}
+  {% endif %}
+  {% endfor %}
+  {% if entry.free %}
+  <p>{{ "Also new" if entry.groups else "New" }}, listed at $0:
+    {% for code in entry.free %}<code>{{ code }}</code>{{ ", " if not loop.last else "." }}{% endfor %}
+  </p>
+  {% endif %}
+</section>
+{% endmacro %}
+
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>AWS price changes, {{ week.title | lower }}</title>
+<meta name="description" content="{{ week.title }}: {{ headline }}">
+<link rel="icon" href="data:,">
+<style>
+  :root {
+    --paper: #fbfaf7; --ink: #1c1b18; --soft: #625e55; --rule: #dcd8ce;
+    --link: #14507a; --down: #17663a; --up: #a3231c;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --paper: #171614; --ink: #ece9e1; --soft: #a49f93; --rule: #37342e;
+      --link: #8dc1ea; --down: #7ccb98; --up: #f0958c;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0 auto; max-width: 60rem; padding: 2.5rem 1.25rem 4rem;
+    background: var(--paper); color: var(--ink);
+    font: 1rem/1.55 system-ui, "Segoe UI", sans-serif;
+  }
+  header { border-bottom: 2px solid var(--ink); padding-bottom: 1.75rem; }
+  .site { margin: 0 0 2.25rem; font-weight: 650; }
+  .week { margin: 0; color: var(--soft); }
+  h1 { margin: .35rem 0 1rem; max-width: 24ch; font-size: clamp(1.9rem, 5vw, 2.9rem); line-height: 1.12; letter-spacing: -.02em; text-wrap: balance; }
+  h2 { margin: 3.25rem 0 .75rem; font-size: 1.45rem; line-height: 1.25; letter-spacing: -.01em; }
+  h3 { margin: 2rem 0 .1rem; font-size: 1.15rem; }
+  h4 { margin: 1.1rem 0 .3rem; font-size: 1rem; }
+  p { max-width: 68ch; }
+  a { color: var(--link); }
+  code { font: .8125rem/1.45 ui-monospace, "Cascadia Mono", Consolas, monospace; color: var(--soft); overflow-wrap: anywhere; }
+  .note, .usage { display: block; color: var(--soft); font-size: .875rem; }
+  p.note { margin-top: 0; }
+
+  table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+  th, td { width: 21%; padding: .6rem 1.25rem .6rem 0; text-align: left; vertical-align: top; font-weight: 400; }
+  th:first-child { width: auto; }
+  thead th { color: var(--soft); font-size: .875rem; border-bottom: 1px solid var(--ink); }
+  td:nth-child(2):last-child, th:nth-child(2):last-child { width: 40%; }
+  tbody { border-bottom: 1px solid var(--rule); }
+  tbody th code { display: block; }
+  .percent { width: 6rem; padding-right: 0; text-align: right; white-space: nowrap; }
+  .cheaper { color: var(--down); font-weight: 600; }
+  .dearer { color: var(--up); font-weight: 600; }
+
+  details { border-top: 1px solid var(--rule); }
+  details:last-of-type { border-bottom: 1px solid var(--rule); }
+  details[open] { padding-bottom: 1.5rem; }
+  summary { padding: .7rem 0; cursor: pointer; }
+  summary .note { display: inline; }
+  details h3 { margin-top: 1rem; }
+  footer { margin-top: 3.5rem; border-top: 2px solid var(--ink); padding-top: 1rem; color: var(--soft); font-size: .9375rem; }
+
+  /* On a phone, put the prices under the item instead of off the screen. */
+  @media (max-width: 40rem) {
+    thead { position: absolute; clip-path: inset(50%); }
+    table, tbody, tr, tbody th, td { display: block; width: auto !important; }
+    tbody { padding: .8rem 0; }
+    tbody th, td { padding: 0; }
+    tr + tr { margin-top: .9rem; }
+    td { margin-top: .3rem; text-align: left !important; }
+    [data-label]::before { content: attr(data-label) ": "; color: var(--soft); }
+    td:empty { display: none; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <p class="site">AWS price changes</p>
+  <p class="week">{{ week.title }}: {{ week.days }}</p>
+  <h1>{{ headline }}</h1>
+  <p>Covers {{ services[:-1] | join(", ") }} and {{ services[-1] }} in {{ region }}, worked out from the
+    price lists AWS publishes.
+    {% if last_move %}The last time an existing price moved was {{ last_move }}.{% endif %}</p>
+</header>
+
+<main>
+{% if this_week %}
+<h2>This week</h2>
+{% for entry in this_week %}
+{{ publication(entry) }}
+{% endfor %}
+{% endif %}
+
+{% if earlier %}
+<h2>Earlier weeks with changes</h2>
+<p>The 12 months before this week. Weeks that are not listed had no changes.</p>
+{% for earlier_week, text, entries in earlier %}
+<details>
+  <summary>{{ earlier_week.days }}: {{ text }}
+    <span class="note">{{ entries | map(attribute="service") | unique | join(", ") }}</span></summary>
+  {% for entry in entries %}
+  {{ publication(entry) }}
+  {% endfor %}
+</details>
+{% endfor %}
+{% endif %}
+
+{% if moves %}
+<h2>Every price that moved since {{ first_day }}</h2>
+<p>{{ moves_text }}{% if not any_rise %} None rose.{% endif %}
+  A cheaper option can also arrive as a new item while the old price stays put. Glue 6.0 did that in October
+  2026: its ETL jobs were listed at $0.308 per DPU-hour, and the $0.44 item stayed. So read the new items too.</p>
+{% for entry in moves %}
+{{ publication(entry, headings=False) }}
+{% endfor %}
+{% endif %}
+
+{% if unclear or not_changes %}
+<h2>What is not counted, and why</h2>
+{% endif %}
+{% if unclear %}
+<p>Here the number changed together with the item's ID or its unit. That looks like AWS correcting its own list,
+  so it is not counted as a price move.</p>
+{% for entry in unclear %}
+{{ publication(entry, headings=False) }}
+{% endfor %}
+{% endif %}
+{% if not_changes %}
+<p>These are the same item at the same price. AWS only gave it a new ID or a new unit label, which a simple
+  comparison would report as one item removed and one added.</p>
+<details>
+  <summary>Show them</summary>
+  {% for entry in not_changes %}
+  {{ publication(entry) }}
+  {% endfor %}
+</details>
+{% endif %}
+</main>
+
+<footer>
+  <p>Built on {{ built }} from {{ "{:,}".format(totals.versions) }} price list versions and
+    {{ "{:,}".format(totals.rows) }} price rows. A week is dated by when AWS published the list, in UTC. AWS often
+    publishes a price some time after the date it applies from.</p>
+  <p>Not made or checked by AWS. If a price here differs from an AWS pricing page, the pricing page is right.
+    Prices exclude tax. For price rises and cuts across every AWS service and region, see
+    <a href="https://costpulse.io/aws-price-changes/">CostPulse</a>.</p>
+</footer>
+</body>
+</html>

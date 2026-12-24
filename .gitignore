@@ -1,0 +1,7 @@
+# Downloaded price lists and the Iceberg tables. Both can be rebuilt with one command.
+/data/
+
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/

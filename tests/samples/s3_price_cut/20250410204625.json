@@ -1,0 +1,331 @@
+{
+ "formatVersion": "v1.0",
+ "disclaimer": "This pricing list is for informational purposes only. All prices are subject to the additional terms included in the pricing pages on http://aws.amazon.com. All Free Tier prices are also subject to the terms included at https://aws.amazon.com/free/",
+ "offerCode": "AmazonS3",
+ "version": "20250410204625",
+ "publicationDate": "2025-04-10T20:46:25Z",
+ "products": {
+  "KU9B6GPUNV4J8TKK": {
+   "sku": "KU9B6GPUNV4J8TKK",
+   "productFamily": "Storage",
+   "attributes": {
+    "servicecode": "AmazonS3",
+    "location": "US East (N. Virginia)",
+    "locationType": "AWS Region",
+    "availability": "N/A",
+    "storageClass": "Intelligent-Tiering",
+    "volumeType": "INTAAS3ObjectOverhead",
+    "usagetype": "TimedStorage-ByteHrs",
+    "operation": "INTAAS3ObjectOverhead",
+    "durability": "N/A",
+    "regionCode": "us-east-1",
+    "servicename": "Amazon Simple Storage Service"
+   }
+  },
+  "UZGSR6458KAW564Q": {
+   "sku": "UZGSR6458KAW564Q",
+   "productFamily": "Storage",
+   "attributes": {
+    "servicecode": "AmazonS3",
+    "location": "US East (N. Virginia)",
+    "locationType": "AWS Region",
+    "availability": "N/A",
+    "storageClass": "Intelligent-Tiering",
+    "volumeType": "INTDAAObjectOverhead",
+    "usagetype": "TimedStorage-ByteHrs",
+    "operation": "INTDAAS3ObjectOverhead",
+    "durability": "N/A",
+    "regionCode": "us-east-1",
+    "servicename": "Amazon Simple Storage Service"
+   }
+  },
+  "AZKVHVH3J9RBZEVM": {
+   "sku": "AZKVHVH3J9RBZEVM",
+   "productFamily": "API Request",
+   "attributes": {
+    "servicecode": "AmazonS3",
+    "location": "US East (N. Virginia)",
+    "locationType": "AWS Region",
+    "group": "S3-API-XZ-Tier2",
+    "groupDescription": "GET and all other requests to Express One Zone",
+    "usagetype": "Requests-XZ-Tier2",
+    "operation": "",
+    "regionCode": "us-east-1",
+    "servicename": "Amazon Simple Storage Service"
+   }
+  },
+  "CFF4F5FZYKV2GKYD": {
+   "sku": "CFF4F5FZYKV2GKYD",
+   "productFamily": "Storage",
+   "attributes": {
+    "servicecode": "AmazonS3",
+    "location": "US East (N. Virginia)",
+    "locationType": "AWS Region",
+    "availability": "99.9%",
+    "storageClass": "High Performance",
+    "volumeType": "Express One Zone",
+    "usagetype": "TimedStorage-XZ-ByteHrs",
+    "operation": "",
+    "durability": "99.999999999%",
+    "regionCode": "us-east-1",
+    "servicename": "Amazon Simple Storage Service"
+   }
+  },
+  "99AHEP6YCFFKSZA3": {
+   "sku": "99AHEP6YCFFKSZA3",
+   "productFamily": "API Request",
+   "attributes": {
+    "servicecode": "AmazonS3",
+    "location": "US East (N. Virginia)",
+    "locationType": "AWS Region",
+    "group": "S3-API-XZ-Tier1",
+    "groupDescription": "PUT/COPY/POST or LIST requests to Express One Zone",
+    "usagetype": "Requests-XZ-Tier1",
+    "operation": "",
+    "regionCode": "us-east-1",
+    "servicename": "Amazon Simple Storage Service"
+   }
+  },
+  "WP9ANXZGBYYSGJEA": {
+   "sku": "WP9ANXZGBYYSGJEA",
+   "productFamily": "Storage",
+   "attributes": {
+    "servicecode": "AmazonS3",
+    "location": "US East (N. Virginia)",
+    "locationType": "AWS Region",
+    "availability": "99.99%",
+    "storageClass": "General Purpose",
+    "volumeType": "Standard",
+    "usagetype": "TimedStorage-ByteHrs",
+    "operation": "",
+    "durability": "99.999999999%",
+    "regionCode": "us-east-1",
+    "servicename": "Amazon Simple Storage Service"
+   }
+  },
+  "DQ5UB82HWX2EEFTM": {
+   "sku": "DQ5UB82HWX2EEFTM",
+   "productFamily": "API Request",
+   "attributes": {
+    "servicecode": "AmazonS3",
+    "location": "US East (N. Virginia)",
+    "locationType": "AWS Region",
+    "group": "S3-API-XZ-Upload",
+    "groupDescription": "Object Upload in Express One Zone",
+    "usagetype": "Upload-XZ",
+    "operation": "",
+    "regionCode": "us-east-1",
+    "servicename": "Amazon Simple Storage Service"
+   }
+  },
+  "T9AETT96P7QHQ78Y": {
+   "sku": "T9AETT96P7QHQ78Y",
+   "productFamily": "API Request",
+   "attributes": {
+    "servicecode": "AmazonS3",
+    "location": "US East (N. Virginia)",
+    "locationType": "AWS Region",
+    "group": "S3-API-XZ-Retrieval",
+    "groupDescription": "Object Retrieval in Express One Zone",
+    "usagetype": "Retrieval-XZ",
+    "operation": "",
+    "regionCode": "us-east-1",
+    "servicename": "Amazon Simple Storage Service"
+   }
+  }
+ },
+ "terms": {
+  "OnDemand": {
+   "99AHEP6YCFFKSZA3": {
+    "99AHEP6YCFFKSZA3.JRTCKXETXF": {
+     "offerTermCode": "JRTCKXETXF",
+     "sku": "99AHEP6YCFFKSZA3",
+     "effectiveDate": "2025-04-10T00:00:00Z",
+     "priceDimensions": {
+      "99AHEP6YCFFKSZA3.JRTCKXETXF.6YS6EN2CT7": {
+       "rateCode": "99AHEP6YCFFKSZA3.JRTCKXETXF.6YS6EN2CT7",
+       "description": "$0.00113 per 1,000 PUT Requests/COPY/POST or LIST Requests to Express One Zone",
+       "beginRange": "0",
+       "endRange": "Inf",
+       "unit": "Requests",
+       "pricePerUnit": {
+        "USD": "0.0000011300"
+       },
+       "appliesTo": []
+      }
+     },
+     "termAttributes": {}
+    }
+   },
+   "DQ5UB82HWX2EEFTM": {
+    "DQ5UB82HWX2EEFTM.JRTCKXETXF": {
+     "offerTermCode": "JRTCKXETXF",
+     "sku": "DQ5UB82HWX2EEFTM",
+     "effectiveDate": "2025-04-10T00:00:00Z",
+     "priceDimensions": {
+      "DQ5UB82HWX2EEFTM.JRTCKXETXF.6YS6EN2CT7": {
+       "rateCode": "DQ5UB82HWX2EEFTM.JRTCKXETXF.6YS6EN2CT7",
+       "description": "$0.0032 per GB for Object Upload in Express One Zone",
+       "beginRange": "0",
+       "endRange": "Inf",
+       "unit": "GB",
+       "pricePerUnit": {
+        "USD": "0.0032000000"
+       },
+       "appliesTo": []
+      }
+     },
+     "termAttributes": {}
+    }
+   },
+   "AZKVHVH3J9RBZEVM": {
+    "AZKVHVH3J9RBZEVM.JRTCKXETXF": {
+     "offerTermCode": "JRTCKXETXF",
+     "sku": "AZKVHVH3J9RBZEVM",
+     "effectiveDate": "2025-04-10T00:00:00Z",
+     "priceDimensions": {
+      "AZKVHVH3J9RBZEVM.JRTCKXETXF.6YS6EN2CT7": {
+       "rateCode": "AZKVHVH3J9RBZEVM.JRTCKXETXF.6YS6EN2CT7",
+       "description": "$0.00003 per 1,000 GET and All Other Requests to Express One Zone",
+       "beginRange": "0",
+       "endRange": "Inf",
+       "unit": "Requests",
+       "pricePerUnit": {
+        "USD": "0.0000000300"
+       },
+       "appliesTo": []
+      }
+     },
+     "termAttributes": {}
+    }
+   },
+   "CFF4F5FZYKV2GKYD": {
+    "CFF4F5FZYKV2GKYD.JRTCKXETXF": {
+     "offerTermCode": "JRTCKXETXF",
+     "sku": "CFF4F5FZYKV2GKYD",
+     "effectiveDate": "2025-04-10T00:00:00Z",
+     "priceDimensions": {
+      "CFF4F5FZYKV2GKYD.JRTCKXETXF.6YS6EN2CT7": {
+       "rateCode": "CFF4F5FZYKV2GKYD.JRTCKXETXF.6YS6EN2CT7",
+       "description": "$0.11 per GB-Mo of Storage in Express One Zone ",
+       "beginRange": "0",
+       "endRange": "Inf",
+       "unit": "GB-Mo",
+       "pricePerUnit": {
+        "USD": "0.1100000000"
+       },
+       "appliesTo": []
+      }
+     },
+     "termAttributes": {}
+    }
+   },
+   "T9AETT96P7QHQ78Y": {
+    "T9AETT96P7QHQ78Y.JRTCKXETXF": {
+     "offerTermCode": "JRTCKXETXF",
+     "sku": "T9AETT96P7QHQ78Y",
+     "effectiveDate": "2025-04-10T00:00:00Z",
+     "priceDimensions": {
+      "T9AETT96P7QHQ78Y.JRTCKXETXF.6YS6EN2CT7": {
+       "rateCode": "T9AETT96P7QHQ78Y.JRTCKXETXF.6YS6EN2CT7",
+       "description": "$0.0006 per GB for Object Retrieval in Express One Zone",
+       "beginRange": "0",
+       "endRange": "Inf",
+       "unit": "GB",
+       "pricePerUnit": {
+        "USD": "0.0006000000"
+       },
+       "appliesTo": []
+      }
+     },
+     "termAttributes": {}
+    }
+   },
+   "KU9B6GPUNV4J8TKK": {
+    "KU9B6GPUNV4J8TKK.JRTCKXETXF": {
+     "offerTermCode": "JRTCKXETXF",
+     "sku": "KU9B6GPUNV4J8TKK",
+     "effectiveDate": "2025-04-10T00:00:00Z",
+     "priceDimensions": {
+      "KU9B6GPUNV4J8TKK.JRTCKXETXF.6YS6EN2CT7": {
+       "rateCode": "KU9B6GPUNV4J8TKK.JRTCKXETXF.6YS6EN2CT7",
+       "description": "$0.021 per GB-Mo for TimedStorage-ByteHrs:INTAAS3ObjectOverhead in US East (N. Virginia)",
+       "beginRange": "0",
+       "endRange": "Inf",
+       "unit": "GB-Mo",
+       "pricePerUnit": {
+        "USD": "0.0210000000"
+       },
+       "appliesTo": []
+      }
+     },
+     "termAttributes": {}
+    }
+   },
+   "UZGSR6458KAW564Q": {
+    "UZGSR6458KAW564Q.JRTCKXETXF": {
+     "offerTermCode": "JRTCKXETXF",
+     "sku": "UZGSR6458KAW564Q",
+     "effectiveDate": "2025-04-10T00:00:00Z",
+     "priceDimensions": {
+      "UZGSR6458KAW564Q.JRTCKXETXF.6YS6EN2CT7": {
+       "rateCode": "UZGSR6458KAW564Q.JRTCKXETXF.6YS6EN2CT7",
+       "description": "$0.021 per GB-Mo for TimedStorage-ByteHrs:INTDAAS3ObjectOverhead in US East (N. Virginia)",
+       "beginRange": "0",
+       "endRange": "Inf",
+       "unit": "GB-Mo",
+       "pricePerUnit": {
+        "USD": "0.0210000000"
+       },
+       "appliesTo": []
+      }
+     },
+     "termAttributes": {}
+    }
+   },
+   "WP9ANXZGBYYSGJEA": {
+    "WP9ANXZGBYYSGJEA.JRTCKXETXF": {
+     "offerTermCode": "JRTCKXETXF",
+     "sku": "WP9ANXZGBYYSGJEA",
+     "effectiveDate": "2025-04-10T00:00:00Z",
+     "priceDimensions": {
+      "WP9ANXZGBYYSGJEA.JRTCKXETXF.PGHJ3S3EYE": {
+       "rateCode": "WP9ANXZGBYYSGJEA.JRTCKXETXF.PGHJ3S3EYE",
+       "description": "$0.023 per GB - first 50 TB / month of storage used",
+       "beginRange": "0",
+       "endRange": "51200",
+       "unit": "GB-Mo",
+       "pricePerUnit": {
+        "USD": "0.0230000000"
+       },
+       "appliesTo": []
+      },
+      "WP9ANXZGBYYSGJEA.JRTCKXETXF.D42MF2PVJS": {
+       "rateCode": "WP9ANXZGBYYSGJEA.JRTCKXETXF.D42MF2PVJS",
+       "description": "$0.022 per GB - next 450 TB / month of storage used",
+       "beginRange": "51200",
+       "endRange": "512000",
+       "unit": "GB-Mo",
+       "pricePerUnit": {
+        "USD": "0.0220000000"
+       },
+       "appliesTo": []
+      },
+      "WP9ANXZGBYYSGJEA.JRTCKXETXF.PXJDJ3YRG3": {
+       "rateCode": "WP9ANXZGBYYSGJEA.JRTCKXETXF.PXJDJ3YRG3",
+       "description": "$0.021 per GB - storage used / month over 500 TB",
+       "beginRange": "512000",
+       "endRange": "Inf",
+       "unit": "GB-Mo",
+       "pricePerUnit": {
+        "USD": "0.0210000000"
+       },
+       "appliesTo": []
+      }
+     },
+     "termAttributes": {}
+    }
+   }
+  }
+ }
+}

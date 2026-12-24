@@ -1,0 +1,61 @@
+# Every Monday: test the code, rebuild the page, commit it and publish it.
+# To switch publishing on, open the repository's Settings > Pages and set the
+# source to "GitHub Actions".
+name: Weekly page
+
+on:
+  schedule:
+    # Monday 05:17 UTC, five hours after the week on the page has ended.
+    # Not on the hour, because that is when GitHub is most likely to run late.
+    - cron: "17 5 * * 1"
+  workflow_dispatch: # a button to run it by hand
+
+permissions:
+  contents: read
+
+concurrency:
+  group: weekly-page
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write # to commit the page
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+
+      - name: Test
+        run: uv run --locked pytest
+
+      # The machine starts empty, so this loads every version again. AWS keeps
+      # them all online, so there is nothing to store between runs.
+      - name: Build the tables and the page
+        run: uv run --locked aws-price-history
+
+      - name: Commit the page
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/index.html
+          git diff --cached --quiet || git commit -m "Weekly page, $(date -u +%F)"
+          git push
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: docs
+
+  publish:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v5

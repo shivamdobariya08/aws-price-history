@@ -1,0 +1,80 @@
+{
+ "formatVersion": "v1.0",
+ "disclaimer": "This pricing list is for informational purposes only. All prices are subject to the additional terms included in the pricing pages on http://aws.amazon.com. All Free Tier prices are also subject to the terms included at https://aws.amazon.com/free/",
+ "offerCode": "AmazonCloudWatch",
+ "version": "20231003183444",
+ "publicationDate": "2023-10-03T18:34:44Z",
+ "products": {
+  "XJRVR4FW7FBFM5Z4": {
+   "sku": "XJRVR4FW7FBFM5Z4",
+   "attributes": {
+    "servicecode": "AmazonCloudWatch",
+    "location": "Any",
+    "locationType": "AWS Region",
+    "group": "CW-CityNetwork",
+    "groupDescription": "CloudWatch City Network",
+    "usagetype": "Global-CW:InternetMonitor-CityNetwork",
+    "operation": "putCityNetwork",
+    "regionCode": "",
+    "servicename": "AmazonCloudWatch"
+   }
+  }
+ },
+ "terms": {
+  "OnDemand": {
+   "XJRVR4FW7FBFM5Z4": {
+    "XJRVR4FW7FBFM5Z4.A429C66SYZ": {
+     "offerTermCode": "A429C66SYZ",
+     "sku": "XJRVR4FW7FBFM5Z4",
+     "effectiveDate": "2023-09-01T00:00:00Z",
+     "priceDimensions": {
+      "XJRVR4FW7FBFM5Z4.A429C66SYZ.JKMFBPG596": {
+       "rateCode": "XJRVR4FW7FBFM5Z4.A429C66SYZ.JKMFBPG596",
+       "description": "Global rate for Internet Monitor - City-Network",
+       "beginRange": "0",
+       "endRange": "74000",
+       "unit": "Internet Monitor - City-Network",
+       "pricePerUnit": {
+        "USD": "0.0000000000"
+       },
+       "appliesTo": [
+        "EBF6YDJF9QJVAWAK",
+        "8YGKGR38SM828R97",
+        "AQD7J354DJ73FAZG",
+        "435ZG4CXW3MHVZFY",
+        "YSJ7HY5BERB6N5YH",
+        "V3GQ9DG8WYVDBED7",
+        "4P6EZTF4G57ZVADE",
+        "UYPGAG8D6SVUKJDN",
+        "AVPVH2E8TC99KRTN",
+        "DP24JTFNVYQSME8Z",
+        "WXC32N8MY9MW5GGW",
+        "Z2YM38GP2Z9W2H87",
+        "5659K4MA73XWBG4A",
+        "ZFC6BXBZH7MRNR2P",
+        "MJC4WT6337SKVF3G",
+        "Q3NM5R7WXYRQS6PM",
+        "TVBC65VKR3GP4AA5",
+        "HDMCWBNY3SJRCY89",
+        "UDFGUG3ZNBDEU93V",
+        "BXKFP32H3KMZD52R",
+        "DTH2H3K4HW388VZ2",
+        "MKHQ285URU6DMCXV",
+        "BVR9J7VNYG9J69M9",
+        "QCMPSBRAQ6N3Q6UM",
+        "KMUVC6R2539S8J82",
+        "UJ8STJJPJM4REUMR",
+        "FZT5GN5A5U8WDC97",
+        "2M3JUY4XQB2CNVTR",
+        "8XDHJUM2DXKFY3YS"
+       ]
+      }
+     },
+     "termAttributes": {
+      "Restriction": "Limited SKU Usage"
+     }
+    }
+   }
+  }
+ }
+}

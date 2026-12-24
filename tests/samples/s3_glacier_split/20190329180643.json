@@ -1,0 +1,115 @@
+{
+ "formatVersion": "v1.0",
+ "disclaimer": "This pricing list is for informational purposes only. All prices are subject to the additional terms included in the pricing pages on http://aws.amazon.com. All Free Tier prices are also subject to the terms included at https://aws.amazon.com/free/",
+ "offerCode": "AmazonS3",
+ "version": "20190329180643",
+ "publicationDate": "2019-03-29T18:06:43Z",
+ "products": {
+  "XMSYDEX5BP3Q5UJE": {
+   "sku": "XMSYDEX5BP3Q5UJE",
+   "attributes": {
+    "servicecode": "AmazonS3",
+    "location": "US East (N. Virginia)",
+    "locationType": "AWS Region",
+    "group": "S3-API-Tier3",
+    "groupDescription": "Restore Object",
+    "usagetype": "Requests-Tier3",
+    "operation": "RestoreObject",
+    "servicename": "Amazon Simple Storage Service"
+   }
+  },
+  "GQYN2VTWYJQVTWHQ": {
+   "sku": "GQYN2VTWYJQVTWHQ",
+   "attributes": {
+    "servicecode": "AmazonS3",
+    "location": "US East (N. Virginia)",
+    "locationType": "AWS Region",
+    "group": "S3-API-Tier3",
+    "groupDescription": "Lifecycle Transition Requests into Glacier Deep Archive",
+    "usagetype": "Requests-Tier3",
+    "operation": "S3-GDATransition",
+    "servicename": "Amazon Simple Storage Service"
+   }
+  },
+  "M2EZ4Q623R8XZ29A": {
+   "sku": "M2EZ4Q623R8XZ29A",
+   "attributes": {
+    "servicecode": "AmazonS3",
+    "location": "US East (N. Virginia)",
+    "locationType": "AWS Region",
+    "group": "S3-API-Tier3",
+    "groupDescription": "Lifecycle Transition Requests into Glacier",
+    "usagetype": "Requests-Tier3",
+    "operation": "S3-GlacierTransition",
+    "servicename": "Amazon Simple Storage Service"
+   }
+  }
+ },
+ "terms": {
+  "OnDemand": {
+   "GQYN2VTWYJQVTWHQ": {
+    "GQYN2VTWYJQVTWHQ.JRTCKXETXF": {
+     "offerTermCode": "JRTCKXETXF",
+     "sku": "GQYN2VTWYJQVTWHQ",
+     "effectiveDate": "2019-03-01T00:00:00Z",
+     "priceDimensions": {
+      "GQYN2VTWYJQVTWHQ.JRTCKXETXF.6YS6EN2CT7": {
+       "rateCode": "GQYN2VTWYJQVTWHQ.JRTCKXETXF.6YS6EN2CT7",
+       "description": "$0.05 per 1,000 Lifecycle requests to Glacier Deep Archive in US East (N. Virginia)",
+       "beginRange": "0",
+       "endRange": "Inf",
+       "unit": "Requests",
+       "pricePerUnit": {
+        "USD": "0.0000500000"
+       },
+       "appliesTo": []
+      }
+     },
+     "termAttributes": {}
+    }
+   },
+   "M2EZ4Q623R8XZ29A": {
+    "M2EZ4Q623R8XZ29A.JRTCKXETXF": {
+     "offerTermCode": "JRTCKXETXF",
+     "sku": "M2EZ4Q623R8XZ29A",
+     "effectiveDate": "2019-03-01T00:00:00Z",
+     "priceDimensions": {
+      "M2EZ4Q623R8XZ29A.JRTCKXETXF.6YS6EN2CT7": {
+       "rateCode": "M2EZ4Q623R8XZ29A.JRTCKXETXF.6YS6EN2CT7",
+       "description": "$0.050 per 1,000 Glacier Requests",
+       "beginRange": "0",
+       "endRange": "Inf",
+       "unit": "Requests",
+       "pricePerUnit": {
+        "USD": "0.0000500000"
+       },
+       "appliesTo": []
+      }
+     },
+     "termAttributes": {}
+    }
+   },
+   "XMSYDEX5BP3Q5UJE": {
+    "XMSYDEX5BP3Q5UJE.JRTCKXETXF": {
+     "offerTermCode": "JRTCKXETXF",
+     "sku": "XMSYDEX5BP3Q5UJE",
+     "effectiveDate": "2019-03-01T00:00:00Z",
+     "priceDimensions": {
+      "XMSYDEX5BP3Q5UJE.JRTCKXETXF.6YS6EN2CT7": {
+       "rateCode": "XMSYDEX5BP3Q5UJE.JRTCKXETXF.6YS6EN2CT7",
+       "description": "$0.050 per 1,000 Glacier Requests",
+       "beginRange": "0",
+       "endRange": "Inf",
+       "unit": "Requests",
+       "pricePerUnit": {
+        "USD": "0.0000500000"
+       },
+       "appliesTo": []
+      }
+     },
+     "termAttributes": {}
+    }
+   }
+  }
+ }
+}

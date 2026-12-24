@@ -1,0 +1,172 @@
+{
+ "formatVersion": "v1.0",
+ "disclaimer": "This pricing list is for informational purposes only. All prices are subject to the additional terms included in the pricing pages on http://aws.amazon.com. All Free Tier prices are also subject to the terms included at https://aws.amazon.com/free/",
+ "offerCode": "AmazonS3",
+ "version": "20161015000153",
+ "publicationDate": "2016-10-15T00:01:53Z",
+ "products": {
+  "WP9ANXZGBYYSGJEA": {
+   "sku": "WP9ANXZGBYYSGJEA",
+   "productFamily": "Storage",
+   "attributes": {
+    "servicecode": "AmazonS3",
+    "location": "US East (N. Virginia)",
+    "locationType": "AWS Region",
+    "availability": "99.99%",
+    "storageClass": "General Purpose",
+    "volumeType": "Standard",
+    "usagetype": "TimedStorage-ByteHrs",
+    "operation": "",
+    "durability": "99.999999999%"
+   }
+  },
+  "HQEH3ZWJVT46JHRG": {
+   "sku": "HQEH3ZWJVT46JHRG",
+   "productFamily": "Data Transfer",
+   "attributes": {
+    "servicecode": "AWSDataTransfer",
+    "transferType": "AWS Outbound",
+    "fromLocation": "US East (N. Virginia)",
+    "fromLocationType": "AWS Region",
+    "toLocation": "External",
+    "toLocationType": "Other",
+    "usagetype": "DataTransfer-Out-Bytes",
+    "operation": ""
+   }
+  }
+ },
+ "terms": {
+  "OnDemand": {
+   "WP9ANXZGBYYSGJEA": {
+    "WP9ANXZGBYYSGJEA.JRTCKXETXF": {
+     "offerTermCode": "JRTCKXETXF",
+     "sku": "WP9ANXZGBYYSGJEA",
+     "effectiveDate": "2016-09-01T00:00:00Z",
+     "priceDimensions": {
+      "WP9ANXZGBYYSGJEA.JRTCKXETXF.D42MF2PVJS": {
+       "rateCode": "WP9ANXZGBYYSGJEA.JRTCKXETXF.D42MF2PVJS",
+       "description": "$0.0290 per GB - next 450 TB / month of storage used",
+       "beginRange": "51200",
+       "endRange": "512000",
+       "unit": "GB-Mo",
+       "pricePerUnit": {
+        "USD": "0.0290000000"
+       },
+       "appliesTo": []
+      },
+      "WP9ANXZGBYYSGJEA.JRTCKXETXF.J25EHUHHDK": {
+       "rateCode": "WP9ANXZGBYYSGJEA.JRTCKXETXF.J25EHUHHDK",
+       "description": "$0.0280 per GB - next 4000 TB / month of storage used",
+       "beginRange": "1024000",
+       "endRange": "5120000",
+       "unit": "GB-Mo",
+       "pricePerUnit": {
+        "USD": "0.0280000000"
+       },
+       "appliesTo": []
+      },
+      "WP9ANXZGBYYSGJEA.JRTCKXETXF.JR3K5QW8G3": {
+       "rateCode": "WP9ANXZGBYYSGJEA.JRTCKXETXF.JR3K5QW8G3",
+       "description": "$0.0275 per GB - storage used /  month over 5000 TB",
+       "beginRange": "5120000",
+       "endRange": "Inf",
+       "unit": "GB-Mo",
+       "pricePerUnit": {
+        "USD": "0.0275000000"
+       },
+       "appliesTo": []
+      },
+      "WP9ANXZGBYYSGJEA.JRTCKXETXF.YJ98HAVVPP": {
+       "rateCode": "WP9ANXZGBYYSGJEA.JRTCKXETXF.YJ98HAVVPP",
+       "description": "$0.0285 per GB - next 500 TB / month of storage used",
+       "beginRange": "512000",
+       "endRange": "1024000",
+       "unit": "GB-Mo",
+       "pricePerUnit": {
+        "USD": "0.0285000000"
+       },
+       "appliesTo": []
+      },
+      "WP9ANXZGBYYSGJEA.JRTCKXETXF.6YNURZBX9Y": {
+       "rateCode": "WP9ANXZGBYYSGJEA.JRTCKXETXF.6YNURZBX9Y",
+       "description": "$0.0300 per GB - first 1 TB / month of storage used",
+       "beginRange": "0",
+       "endRange": "1024",
+       "unit": "GB-Mo",
+       "pricePerUnit": {
+        "USD": "0.0300000000"
+       },
+       "appliesTo": []
+      },
+      "WP9ANXZGBYYSGJEA.JRTCKXETXF.QUZRP4P8Y4": {
+       "rateCode": "WP9ANXZGBYYSGJEA.JRTCKXETXF.QUZRP4P8Y4",
+       "description": "$0.0295 per GB - next 49 TB / month of storage used",
+       "beginRange": "1024",
+       "endRange": "51200",
+       "unit": "GB-Mo",
+       "pricePerUnit": {
+        "USD": "0.0295000000"
+       },
+       "appliesTo": []
+      }
+     },
+     "termAttributes": {}
+    }
+   },
+   "HQEH3ZWJVT46JHRG": {
+    "HQEH3ZWJVT46JHRG.JRTCKXETXF": {
+     "offerTermCode": "JRTCKXETXF",
+     "sku": "HQEH3ZWJVT46JHRG",
+     "effectiveDate": "2016-09-01T00:00:00Z",
+     "priceDimensions": {
+      "HQEH3ZWJVT46JHRG.JRTCKXETXF.VF6T3GAUKQ": {
+       "rateCode": "HQEH3ZWJVT46JHRG.JRTCKXETXF.VF6T3GAUKQ",
+       "description": "$0.085 per GB - next 40 TB / month data transfer out",
+       "beginRange": "10240",
+       "endRange": "51200",
+       "unit": "GB",
+       "pricePerUnit": {
+        "USD": "0.0850000000"
+       },
+       "appliesTo": []
+      },
+      "HQEH3ZWJVT46JHRG.JRTCKXETXF.GPHXDESFBB": {
+       "rateCode": "HQEH3ZWJVT46JHRG.JRTCKXETXF.GPHXDESFBB",
+       "description": "$0.050 per GB - greater than 150 TB / month data transfer out",
+       "beginRange": "153600",
+       "endRange": "Inf",
+       "unit": "GB",
+       "pricePerUnit": {
+        "USD": "0.0500000000"
+       },
+       "appliesTo": []
+      },
+      "HQEH3ZWJVT46JHRG.JRTCKXETXF.Q3Z75P77EN": {
+       "rateCode": "HQEH3ZWJVT46JHRG.JRTCKXETXF.Q3Z75P77EN",
+       "description": "$0.090 per GB - first 10 TB / month data transfer out beyond the global free tier",
+       "beginRange": "0",
+       "endRange": "10240",
+       "unit": "GB",
+       "pricePerUnit": {
+        "USD": "0.0900000000"
+       },
+       "appliesTo": []
+      },
+      "HQEH3ZWJVT46JHRG.JRTCKXETXF.N9EW5UVVPA": {
+       "rateCode": "HQEH3ZWJVT46JHRG.JRTCKXETXF.N9EW5UVVPA",
+       "description": "$0.070 per GB - next 100 TB / month data transfer out",
+       "beginRange": "51200",
+       "endRange": "153600",
+       "unit": "GB",
+       "pricePerUnit": {
+        "USD": "0.0700000000"
+       },
+       "appliesTo": []
+      }
+     },
+     "termAttributes": {}
+    }
+   }
+  }
+ }
+}

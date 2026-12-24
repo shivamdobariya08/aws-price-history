@@ -1,0 +1,32 @@
+[project]
+name = "aws-price-history"
+version = "0.1.0"
+description = "Keeps the history of AWS's published price lists in Apache Iceberg tables and writes a weekly page of what changed."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.12"
+dependencies = [
+    "jinja2>=3.1",
+    "pyiceberg[pyarrow,sql-sqlite]>=0.12,<0.13",
+    "urllib3>=2.2",
+]
+
+[project.scripts]
+aws-price-history = "aws_price_history.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["uv_build>=0.13.7,<0.14"]
+build-backend = "uv_build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["B", "E", "F", "I", "SIM", "UP", "W"]

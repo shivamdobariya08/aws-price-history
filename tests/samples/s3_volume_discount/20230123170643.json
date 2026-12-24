@@ -1,0 +1,71 @@
+{
+ "formatVersion": "v1.0",
+ "disclaimer": "This pricing list is for informational purposes only. All prices are subject to the additional terms included in the pricing pages on http://aws.amazon.com. All Free Tier prices are also subject to the terms included at https://aws.amazon.com/free/",
+ "offerCode": "AmazonS3",
+ "version": "20230123170643",
+ "publicationDate": "2023-01-23T17:06:43Z",
+ "products": {
+  "PWNMYRK4GT93REV7": {
+   "sku": "PWNMYRK4GT93REV7",
+   "productFamily": "Fee",
+   "attributes": {
+    "servicecode": "AmazonS3",
+    "location": "US East (N. Virginia)",
+    "locationType": "AWS Region",
+    "feeCode": "S3-StorageLens",
+    "feeDescription": "Per object fee for objects included in Storage Lens",
+    "usagetype": "USE1-StorageLens-ObjCount",
+    "operation": "StorageLens",
+    "regionCode": "us-east-1",
+    "servicename": "Amazon Simple Storage Service"
+   }
+  }
+ },
+ "terms": {
+  "OnDemand": {
+   "PWNMYRK4GT93REV7": {
+    "PWNMYRK4GT93REV7.JRTCKXETXF": {
+     "offerTermCode": "JRTCKXETXF",
+     "sku": "PWNMYRK4GT93REV7",
+     "effectiveDate": "2023-01-01T00:00:00Z",
+     "priceDimensions": {
+      "PWNMYRK4GT93REV7.JRTCKXETXF.E4EFPBSQ6U": {
+       "rateCode": "PWNMYRK4GT93REV7.JRTCKXETXF.E4EFPBSQ6U",
+       "description": "$0.20 per MM objects per monthfor the first 25B objects for Storage Lens to US East (N. Virginia)",
+       "beginRange": "0",
+       "endRange": "25000000000",
+       "unit": "Objects",
+       "pricePerUnit": {
+        "USD": "0.0000002000"
+       },
+       "appliesTo": []
+      },
+      "PWNMYRK4GT93REV7.JRTCKXETXF.VZVC66HZSM": {
+       "rateCode": "PWNMYRK4GT93REV7.JRTCKXETXF.VZVC66HZSM",
+       "description": "$0.16 per MM objects per month for 25B to 100B objects for Storage Lens to US East (N. Virginia)",
+       "beginRange": "25000000000",
+       "endRange": "100000000000",
+       "unit": "Objects",
+       "pricePerUnit": {
+        "USD": "0.0000001600"
+       },
+       "appliesTo": []
+      },
+      "PWNMYRK4GT93REV7.JRTCKXETXF.WQM8VUGNUA": {
+       "rateCode": "PWNMYRK4GT93REV7.JRTCKXETXF.WQM8VUGNUA",
+       "description": "$0.12 per MM objects per month for 100B+ objects for Storage Lens to US East (N. Virginia)",
+       "beginRange": "100000000000",
+       "endRange": "Inf",
+       "unit": "Objects",
+       "pricePerUnit": {
+        "USD": "0.0000001200"
+       },
+       "appliesTo": []
+      }
+     },
+     "termAttributes": {}
+    }
+   }
+  }
+ }
+}

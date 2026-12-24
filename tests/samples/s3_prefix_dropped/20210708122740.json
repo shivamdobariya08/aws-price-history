@@ -1,0 +1,149 @@
+{
+ "formatVersion": "v1.0",
+ "disclaimer": "This pricing list is for informational purposes only. All prices are subject to the additional terms included in the pricing pages on http://aws.amazon.com. All Free Tier prices are also subject to the terms included at https://aws.amazon.com/free/",
+ "offerCode": "AmazonS3",
+ "version": "20210708122740",
+ "publicationDate": "2021-07-08T12:27:40Z",
+ "products": {
+  "DTFUVA4VWBP8ZQ6D": {
+   "sku": "DTFUVA4VWBP8ZQ6D",
+   "attributes": {
+    "servicecode": "AmazonS3",
+    "location": "US East (N. Virginia)",
+    "locationType": "AWS Region",
+    "storageClass": "Intelligent-Tiering",
+    "volumeType": "INTDAAObjectOverhead",
+    "usagetype": "TimedStorage-INT-DAA-ByteHrs",
+    "operation": "INTDAAObjectOverhead",
+    "servicename": "Amazon Simple Storage Service"
+   }
+  },
+  "CRC8UP36GSCYTHBZ": {
+   "sku": "CRC8UP36GSCYTHBZ",
+   "attributes": {
+    "servicecode": "AmazonS3",
+    "location": "US East (N. Virginia)",
+    "locationType": "AWS Region",
+    "storageClass": "Intelligent-Tiering",
+    "volumeType": "INTAAObjectOverhead",
+    "usagetype": "TimedStorage-INT-AA-ByteHrs",
+    "operation": "INTAAObjectOverhead",
+    "servicename": "Amazon Simple Storage Service"
+   }
+  },
+  "82TFRVR9729PGTNP": {
+   "sku": "82TFRVR9729PGTNP",
+   "attributes": {
+    "servicecode": "AmazonS3",
+    "location": "US East (N. Virginia)",
+    "locationType": "AWS Region",
+    "storageClass": "Intelligent-Tiering",
+    "volumeType": "IntelligentTieringDeepArchiveStorage",
+    "usagetype": "TimedStorage-INT-DAA-ByteHrs",
+    "operation": "",
+    "servicename": "Amazon Simple Storage Service"
+   }
+  },
+  "UDS7BPFBC39U3TCH": {
+   "sku": "UDS7BPFBC39U3TCH",
+   "attributes": {
+    "servicecode": "AmazonS3",
+    "location": "US East (N. Virginia)",
+    "locationType": "AWS Region",
+    "storageClass": "Intelligent-Tiering",
+    "volumeType": "IntelligentTieringArchiveStorage",
+    "usagetype": "TimedStorage-INT-AA-ByteHrs",
+    "operation": "",
+    "servicename": "Amazon Simple Storage Service"
+   }
+  }
+ },
+ "terms": {
+  "OnDemand": {
+   "DTFUVA4VWBP8ZQ6D": {
+    "DTFUVA4VWBP8ZQ6D.JRTCKXETXF": {
+     "offerTermCode": "JRTCKXETXF",
+     "sku": "DTFUVA4VWBP8ZQ6D",
+     "effectiveDate": "2021-06-01T00:00:00Z",
+     "priceDimensions": {
+      "DTFUVA4VWBP8ZQ6D.JRTCKXETXF.6YS6EN2CT7": {
+       "rateCode": "DTFUVA4VWBP8ZQ6D.JRTCKXETXF.6YS6EN2CT7",
+       "description": "$0.00099 per Gigabyte Month for TimedStorage-INT-DAA-ByteHrs:INTDAAObjectOverhead in US East (N. Virginia)",
+       "beginRange": "0",
+       "endRange": "Inf",
+       "unit": "GB-Mo",
+       "pricePerUnit": {
+        "USD": "0.0009900000"
+       },
+       "appliesTo": []
+      }
+     },
+     "termAttributes": {}
+    }
+   },
+   "82TFRVR9729PGTNP": {
+    "82TFRVR9729PGTNP.JRTCKXETXF": {
+     "offerTermCode": "JRTCKXETXF",
+     "sku": "82TFRVR9729PGTNP",
+     "effectiveDate": "2021-06-01T00:00:00Z",
+     "priceDimensions": {
+      "82TFRVR9729PGTNP.JRTCKXETXF.6YS6EN2CT7": {
+       "rateCode": "82TFRVR9729PGTNP.JRTCKXETXF.6YS6EN2CT7",
+       "description": "$0.00099 per Gigabyte Month for TimedStorage-INT-DAA-ByteHrs:IntelligentTieringDAAStorage in US East (N. Virginia)",
+       "beginRange": "0",
+       "endRange": "Inf",
+       "unit": "GB-Mo",
+       "pricePerUnit": {
+        "USD": "0.0009900000"
+       },
+       "appliesTo": []
+      }
+     },
+     "termAttributes": {}
+    }
+   },
+   "CRC8UP36GSCYTHBZ": {
+    "CRC8UP36GSCYTHBZ.JRTCKXETXF": {
+     "offerTermCode": "JRTCKXETXF",
+     "sku": "CRC8UP36GSCYTHBZ",
+     "effectiveDate": "2021-06-01T00:00:00Z",
+     "priceDimensions": {
+      "CRC8UP36GSCYTHBZ.JRTCKXETXF.6YS6EN2CT7": {
+       "rateCode": "CRC8UP36GSCYTHBZ.JRTCKXETXF.6YS6EN2CT7",
+       "description": "$0.004 per Gigabyte Month for TimedStorage-INT-AA-ByteHrs:INTAAObjectOverhead in US East (N. Virginia)",
+       "beginRange": "0",
+       "endRange": "Inf",
+       "unit": "GB-Mo",
+       "pricePerUnit": {
+        "USD": "0.0040000000"
+       },
+       "appliesTo": []
+      }
+     },
+     "termAttributes": {}
+    }
+   },
+   "UDS7BPFBC39U3TCH": {
+    "UDS7BPFBC39U3TCH.JRTCKXETXF": {
+     "offerTermCode": "JRTCKXETXF",
+     "sku": "UDS7BPFBC39U3TCH",
+     "effectiveDate": "2021-06-01T00:00:00Z",
+     "priceDimensions": {
+      "UDS7BPFBC39U3TCH.JRTCKXETXF.6YS6EN2CT7": {
+       "rateCode": "UDS7BPFBC39U3TCH.JRTCKXETXF.6YS6EN2CT7",
+       "description": "$0.004 per Gigabyte Month for TimedStorage-INT-AA-ByteHrs:IntelligentTieringAAStorage in US East (N. Virginia)",
+       "beginRange": "0",
+       "endRange": "Inf",
+       "unit": "GB-Mo",
+       "pricePerUnit": {
+        "USD": "0.0040000000"
+       },
+       "appliesTo": []
+      }
+     },
+     "termAttributes": {}
+    }
+   }
+  }
+ }
+}

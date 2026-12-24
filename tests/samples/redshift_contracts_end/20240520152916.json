@@ -1,0 +1,56 @@
+{
+ "formatVersion": "v1.0",
+ "disclaimer": "This pricing list is for informational purposes only. All prices are subject to the additional terms included in the pricing pages on http://aws.amazon.com. All Free Tier prices are also subject to the terms included at https://aws.amazon.com/free/",
+ "offerCode": "AmazonRedshift",
+ "version": "20240520152916",
+ "publicationDate": "2024-05-20T15:29:16Z",
+ "products": {
+  "HG8UH9XWXYJ697H2": {
+   "sku": "HG8UH9XWXYJ697H2",
+   "productFamily": "Compute Instance",
+   "attributes": {
+    "servicecode": "AmazonRedshift",
+    "location": "US East (N. Virginia)",
+    "locationType": "AWS Region",
+    "instanceType": "dc2.large",
+    "currentGeneration": "Yes",
+    "vcpu": "2",
+    "memory": "15 GiB",
+    "storage": "0.16TB SSD",
+    "io": "0.60 GB/s",
+    "usagetype": "Node:dc2.large",
+    "operation": "RunComputeNode:0001",
+    "ecu": "7",
+    "regionCode": "us-east-1",
+    "servicename": "Amazon Redshift",
+    "usageFamily": "Dense Compute"
+   }
+  }
+ },
+ "terms": {
+  "OnDemand": {
+   "HG8UH9XWXYJ697H2": {
+    "HG8UH9XWXYJ697H2.JRTCKXETXF": {
+     "offerTermCode": "JRTCKXETXF",
+     "sku": "HG8UH9XWXYJ697H2",
+     "effectiveDate": "2024-05-01T00:00:00Z",
+     "priceDimensions": {
+      "HG8UH9XWXYJ697H2.JRTCKXETXF.6YS6EN2CT7": {
+       "rateCode": "HG8UH9XWXYJ697H2.JRTCKXETXF.6YS6EN2CT7",
+       "description": "$0.250 per Redshift Dense Compute Large (DC2.L) Compute Node-hour (or partial hour)",
+       "beginRange": "0",
+       "endRange": "Inf",
+       "unit": "Hrs",
+       "pricePerUnit": {
+        "USD": "0.2500000000"
+       },
+       "appliesTo": []
+      }
+     },
+     "termAttributes": {}
+    }
+   }
+  },
+  "Reserved": {}
+ }
+}

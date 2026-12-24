@@ -1,0 +1,48 @@
+{
+ "formatVersion": "v1.0",
+ "disclaimer": "This pricing list is for informational purposes only. All prices are subject to the additional terms included in the pricing pages on http://aws.amazon.com. All Free Tier prices are also subject to the terms included at https://aws.amazon.com/free/",
+ "offerCode": "AmazonS3",
+ "version": "20190312224723",
+ "publicationDate": "2019-03-12T22:47:23Z",
+ "products": {
+  "PMUT7ESY7W5QN2KZ": {
+   "sku": "PMUT7ESY7W5QN2KZ",
+   "productFamily": "API Request",
+   "attributes": {
+    "servicecode": "AmazonS3",
+    "location": "US East (N. Virginia)",
+    "locationType": "AWS Region",
+    "group": "S3-API-Tier3",
+    "groupDescription": "Glacier Requests",
+    "usagetype": "Requests-Tier3",
+    "operation": "",
+    "servicename": "Amazon Simple Storage Service"
+   }
+  }
+ },
+ "terms": {
+  "OnDemand": {
+   "PMUT7ESY7W5QN2KZ": {
+    "PMUT7ESY7W5QN2KZ.JRTCKXETXF": {
+     "offerTermCode": "JRTCKXETXF",
+     "sku": "PMUT7ESY7W5QN2KZ",
+     "effectiveDate": "2018-12-01T00:00:00Z",
+     "priceDimensions": {
+      "PMUT7ESY7W5QN2KZ.JRTCKXETXF.6YS6EN2CT7": {
+       "rateCode": "PMUT7ESY7W5QN2KZ.JRTCKXETXF.6YS6EN2CT7",
+       "description": "$0.050 per 1,000 Glacier Requests",
+       "beginRange": "0",
+       "endRange": "Inf",
+       "unit": "Requests",
+       "pricePerUnit": {
+        "USD": "0.0000500000"
+       },
+       "appliesTo": []
+      }
+     },
+     "termAttributes": {}
+    }
+   }
+  }
+ }
+}

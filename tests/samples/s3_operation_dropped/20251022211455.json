@@ -1,0 +1,83 @@
+{
+ "formatVersion": "v1.0",
+ "disclaimer": "This pricing list is for informational purposes only. All prices are subject to the additional terms included in the pricing pages on http://aws.amazon.com. All Free Tier prices are also subject to the terms included at https://aws.amazon.com/free/",
+ "offerCode": "AmazonS3",
+ "version": "20251022211455",
+ "publicationDate": "2025-10-22T21:14:55Z",
+ "products": {
+  "TH43ZXH75AC5F7PY": {
+   "sku": "TH43ZXH75AC5F7PY",
+   "attributes": {
+    "servicecode": "AmazonS3",
+    "location": "US East (N. Virginia)",
+    "locationType": "AWS Region",
+    "group": "S3-API-Vectors-Tier1",
+    "groupDescription": "Tier1 Vectors API Requests",
+    "usagetype": "Vectors-Request-Tier1",
+    "operation": "",
+    "regionCode": "us-east-1",
+    "servicename": "Amazon Simple Storage Service"
+   }
+  },
+  "2BQUMRDD22MFPN2J": {
+   "sku": "2BQUMRDD22MFPN2J",
+   "attributes": {
+    "servicecode": "AmazonS3",
+    "location": "US East (N. Virginia)",
+    "locationType": "AWS Region",
+    "group": "S3-API-Vectors-Tier2",
+    "groupDescription": "Tier2 Vectors API Requests",
+    "usagetype": "Vectors-Request-Tier2",
+    "operation": "",
+    "regionCode": "us-east-1",
+    "servicename": "Amazon Simple Storage Service"
+   }
+  }
+ },
+ "terms": {
+  "OnDemand": {
+   "2BQUMRDD22MFPN2J": {
+    "2BQUMRDD22MFPN2J.JRTCKXETXF": {
+     "offerTermCode": "JRTCKXETXF",
+     "sku": "2BQUMRDD22MFPN2J",
+     "effectiveDate": "2025-10-01T00:00:00Z",
+     "priceDimensions": {
+      "2BQUMRDD22MFPN2J.JRTCKXETXF.6YS6EN2CT7": {
+       "rateCode": "2BQUMRDD22MFPN2J.JRTCKXETXF.6YS6EN2CT7",
+       "description": "$0.055 per 1,000 Tier2 Vectors API Requests",
+       "beginRange": "0",
+       "endRange": "Inf",
+       "unit": "Requests",
+       "pricePerUnit": {
+        "USD": "0.0000550000"
+       },
+       "appliesTo": []
+      }
+     },
+     "termAttributes": {}
+    }
+   },
+   "TH43ZXH75AC5F7PY": {
+    "TH43ZXH75AC5F7PY.JRTCKXETXF": {
+     "offerTermCode": "JRTCKXETXF",
+     "sku": "TH43ZXH75AC5F7PY",
+     "effectiveDate": "2025-10-01T00:00:00Z",
+     "priceDimensions": {
+      "TH43ZXH75AC5F7PY.JRTCKXETXF.6YS6EN2CT7": {
+       "rateCode": "TH43ZXH75AC5F7PY.JRTCKXETXF.6YS6EN2CT7",
+       "description": "$0.055 per 1,000 Tier1 Vectors API Requests",
+       "beginRange": "0",
+       "endRange": "Inf",
+       "unit": "Requests",
+       "pricePerUnit": {
+        "USD": "0.0000550000"
+       },
+       "appliesTo": []
+      }
+     },
+     "termAttributes": {}
+    }
+   }
+  }
+ }
+}

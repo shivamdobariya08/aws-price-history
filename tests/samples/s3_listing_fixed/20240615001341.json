@@ -1,0 +1,48 @@
+{
+ "formatVersion": "v1.0",
+ "disclaimer": "This pricing list is for informational purposes only. All prices are subject to the additional terms included in the pricing pages on http://aws.amazon.com. All Free Tier prices are also subject to the terms included at https://aws.amazon.com/free/",
+ "offerCode": "AmazonS3",
+ "version": "20240615001341",
+ "publicationDate": "2024-06-15T00:13:41Z",
+ "products": {
+  "JN35AVNGPE62WRVG": {
+   "sku": "JN35AVNGPE62WRVG",
+   "attributes": {
+    "servicecode": "AmazonS3",
+    "location": "US East (N. Virginia)",
+    "locationType": "AWS Region",
+    "group": "S3-API-INT-AdditionalRequest",
+    "groupDescription": "Restore Object",
+    "usagetype": "AdditionalRequest-INT",
+    "operation": "RestoreObject",
+    "regionCode": "us-east-1",
+    "servicename": "Amazon Simple Storage Service"
+   }
+  }
+ },
+ "terms": {
+  "OnDemand": {
+   "JN35AVNGPE62WRVG": {
+    "JN35AVNGPE62WRVG.JRTCKXETXF": {
+     "offerTermCode": "JRTCKXETXF",
+     "sku": "JN35AVNGPE62WRVG",
+     "effectiveDate": "2024-06-01T00:00:00Z",
+     "priceDimensions": {
+      "JN35AVNGPE62WRVG.JRTCKXETXF.6YS6EN2CT7": {
+       "rateCode": "JN35AVNGPE62WRVG.JRTCKXETXF.6YS6EN2CT7",
+       "description": "$0.0004 per 1,000 Requests for AdditionalRequest-INT:RestoreObject in US East (N. Virginia)",
+       "beginRange": "0",
+       "endRange": "Inf",
+       "unit": "Requests",
+       "pricePerUnit": {
+        "USD": "0.0000004000"
+       },
+       "appliesTo": []
+      }
+     },
+     "termAttributes": {}
+    }
+   }
+  }
+ }
+}

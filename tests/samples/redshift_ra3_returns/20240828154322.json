@@ -1,0 +1,233 @@
+{
+ "formatVersion": "v1.0",
+ "disclaimer": "This pricing list is for informational purposes only. All prices are subject to the additional terms included in the pricing pages on http://aws.amazon.com. All Free Tier prices are also subject to the terms included at https://aws.amazon.com/free/",
+ "offerCode": "AmazonRedshift",
+ "version": "20240828154322",
+ "publicationDate": "2024-08-28T15:43:22Z",
+ "products": {
+  "YVF6CSKM7D9MR6YP": {
+   "sku": "YVF6CSKM7D9MR6YP",
+   "productFamily": "Compute Instance",
+   "attributes": {
+    "servicecode": "AmazonRedshift",
+    "location": "US East (N. Virginia)",
+    "locationType": "AWS Region",
+    "instanceType": "ra3.xlplus",
+    "currentGeneration": "Yes",
+    "vcpu": "4",
+    "memory": "32 GiB",
+    "storage": "32TB RMS",
+    "io": "0.65 GB/s",
+    "usagetype": "Node:ra3.xlplus",
+    "operation": "RunComputeNode:0001",
+    "ecu": "12.375",
+    "regionCode": "us-east-1",
+    "servicename": "Amazon Redshift",
+    "usageFamily": "RA3"
+   }
+  }
+ },
+ "terms": {
+  "OnDemand": {
+   "YVF6CSKM7D9MR6YP": {
+    "YVF6CSKM7D9MR6YP.JRTCKXETXF": {
+     "offerTermCode": "JRTCKXETXF",
+     "sku": "YVF6CSKM7D9MR6YP",
+     "effectiveDate": "2024-08-01T00:00:00Z",
+     "priceDimensions": {
+      "YVF6CSKM7D9MR6YP.JRTCKXETXF.6YS6EN2CT7": {
+       "rateCode": "YVF6CSKM7D9MR6YP.JRTCKXETXF.6YS6EN2CT7",
+       "description": "$1.086 per Redshift RA3.XLPLUS Compute Node-hour",
+       "beginRange": "0",
+       "endRange": "Inf",
+       "unit": "Hrs",
+       "pricePerUnit": {
+        "USD": "1.0860000000"
+       },
+       "appliesTo": []
+      }
+     },
+     "termAttributes": {}
+    }
+   }
+  },
+  "Reserved": {
+   "YVF6CSKM7D9MR6YP": {
+    "YVF6CSKM7D9MR6YP.BPH4J8HBKS": {
+     "offerTermCode": "BPH4J8HBKS",
+     "sku": "YVF6CSKM7D9MR6YP",
+     "effectiveDate": "2020-11-01T00:00:00Z",
+     "priceDimensions": {
+      "YVF6CSKM7D9MR6YP.BPH4J8HBKS.6YS6EN2CT7": {
+       "rateCode": "YVF6CSKM7D9MR6YP.BPH4J8HBKS.6YS6EN2CT7",
+       "description": "Redshift, ra3.xlplus reserved instance applied",
+       "beginRange": "0",
+       "endRange": "Inf",
+       "unit": "Hrs",
+       "pricePerUnit": {
+        "USD": "0.4725000000"
+       },
+       "appliesTo": []
+      }
+     },
+     "termAttributes": {
+      "LeaseContractLength": "3yr",
+      "PurchaseOption": "No Upfront",
+      "OfferingClass": "standard"
+     }
+    },
+    "YVF6CSKM7D9MR6YP.NQ3QZPMQV9": {
+     "offerTermCode": "NQ3QZPMQV9",
+     "sku": "YVF6CSKM7D9MR6YP",
+     "effectiveDate": "2020-11-01T00:00:00Z",
+     "priceDimensions": {
+      "YVF6CSKM7D9MR6YP.NQ3QZPMQV9.6YS6EN2CT7": {
+       "rateCode": "YVF6CSKM7D9MR6YP.NQ3QZPMQV9.6YS6EN2CT7",
+       "description": "Redshift, ra3.xlplus reserved instance applied",
+       "beginRange": "0",
+       "endRange": "Inf",
+       "unit": "Hrs",
+       "pricePerUnit": {
+        "USD": "0.0000000000"
+       },
+       "appliesTo": []
+      },
+      "YVF6CSKM7D9MR6YP.NQ3QZPMQV9.2TG2D8R56U": {
+       "rateCode": "YVF6CSKM7D9MR6YP.NQ3QZPMQV9.2TG2D8R56U",
+       "description": "Upfront Fee",
+       "unit": "Quantity",
+       "pricePerUnit": {
+        "USD": "10703"
+       },
+       "appliesTo": []
+      }
+     },
+     "termAttributes": {
+      "LeaseContractLength": "3yr",
+      "PurchaseOption": "All Upfront",
+      "OfferingClass": "standard"
+     }
+    },
+    "YVF6CSKM7D9MR6YP.38NPMPTW36": {
+     "offerTermCode": "38NPMPTW36",
+     "sku": "YVF6CSKM7D9MR6YP",
+     "effectiveDate": "2020-11-01T00:00:00Z",
+     "priceDimensions": {
+      "YVF6CSKM7D9MR6YP.38NPMPTW36.6YS6EN2CT7": {
+       "rateCode": "YVF6CSKM7D9MR6YP.38NPMPTW36.6YS6EN2CT7",
+       "description": "Redshift, ra3.xlplus reserved instance applied",
+       "beginRange": "0",
+       "endRange": "Inf",
+       "unit": "Hrs",
+       "pricePerUnit": {
+        "USD": "0.2144980000"
+       },
+       "appliesTo": []
+      },
+      "YVF6CSKM7D9MR6YP.38NPMPTW36.2TG2D8R56U": {
+       "rateCode": "YVF6CSKM7D9MR6YP.38NPMPTW36.2TG2D8R56U",
+       "description": "Upfront Fee",
+       "unit": "Quantity",
+       "pricePerUnit": {
+        "USD": "5637"
+       },
+       "appliesTo": []
+      }
+     },
+     "termAttributes": {
+      "LeaseContractLength": "3yr",
+      "PurchaseOption": "Partial Upfront",
+      "OfferingClass": "standard"
+     }
+    },
+    "YVF6CSKM7D9MR6YP.HU7G6KETJZ": {
+     "offerTermCode": "HU7G6KETJZ",
+     "sku": "YVF6CSKM7D9MR6YP",
+     "effectiveDate": "2020-11-01T00:00:00Z",
+     "priceDimensions": {
+      "YVF6CSKM7D9MR6YP.HU7G6KETJZ.6YS6EN2CT7": {
+       "rateCode": "YVF6CSKM7D9MR6YP.HU7G6KETJZ.6YS6EN2CT7",
+       "description": "Redshift, ra3.xlplus reserved instance applied",
+       "beginRange": "0",
+       "endRange": "Inf",
+       "unit": "Hrs",
+       "pricePerUnit": {
+        "USD": "0.3638130000"
+       },
+       "appliesTo": []
+      },
+      "YVF6CSKM7D9MR6YP.HU7G6KETJZ.2TG2D8R56U": {
+       "rateCode": "YVF6CSKM7D9MR6YP.HU7G6KETJZ.2TG2D8R56U",
+       "description": "Upfront Fee",
+       "unit": "Quantity",
+       "pricePerUnit": {
+        "USD": "3187"
+       },
+       "appliesTo": []
+      }
+     },
+     "termAttributes": {
+      "LeaseContractLength": "1yr",
+      "PurchaseOption": "Partial Upfront",
+      "OfferingClass": "standard"
+     }
+    },
+    "YVF6CSKM7D9MR6YP.4NA7Y494T4": {
+     "offerTermCode": "4NA7Y494T4",
+     "sku": "YVF6CSKM7D9MR6YP",
+     "effectiveDate": "2020-11-01T00:00:00Z",
+     "priceDimensions": {
+      "YVF6CSKM7D9MR6YP.4NA7Y494T4.6YS6EN2CT7": {
+       "rateCode": "YVF6CSKM7D9MR6YP.4NA7Y494T4.6YS6EN2CT7",
+       "description": "Redshift, ra3.xlplus reserved instance applied",
+       "beginRange": "0",
+       "endRange": "Inf",
+       "unit": "Hrs",
+       "pricePerUnit": {
+        "USD": "0.7602000000"
+       },
+       "appliesTo": []
+      }
+     },
+     "termAttributes": {
+      "LeaseContractLength": "1yr",
+      "PurchaseOption": "No Upfront",
+      "OfferingClass": "standard"
+     }
+    },
+    "YVF6CSKM7D9MR6YP.6QCMYABX3D": {
+     "offerTermCode": "6QCMYABX3D",
+     "sku": "YVF6CSKM7D9MR6YP",
+     "effectiveDate": "2020-11-01T00:00:00Z",
+     "priceDimensions": {
+      "YVF6CSKM7D9MR6YP.6QCMYABX3D.6YS6EN2CT7": {
+       "rateCode": "YVF6CSKM7D9MR6YP.6QCMYABX3D.6YS6EN2CT7",
+       "description": "Redshift, ra3.xlplus reserved instance applied",
+       "beginRange": "0",
+       "endRange": "Inf",
+       "unit": "Hrs",
+       "pricePerUnit": {
+        "USD": "0.0000000000"
+       },
+       "appliesTo": []
+      },
+      "YVF6CSKM7D9MR6YP.6QCMYABX3D.2TG2D8R56U": {
+       "rateCode": "YVF6CSKM7D9MR6YP.6QCMYABX3D.2TG2D8R56U",
+       "description": "Upfront Fee",
+       "unit": "Quantity",
+       "pricePerUnit": {
+        "USD": "6279"
+       },
+       "appliesTo": []
+      }
+     },
+     "termAttributes": {
+      "LeaseContractLength": "1yr",
+      "PurchaseOption": "All Upfront",
+      "OfferingClass": "standard"
+     }
+    }
+   }
+  }
+ }
+}

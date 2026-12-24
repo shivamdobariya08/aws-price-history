@@ -1,0 +1,2237 @@
+<!doctype html>
+
+
+
+
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>AWS price changes, week 51, 2026</title>
+<meta name="description" content="Week 51, 2026: No existing price moved. 13 new items were listed, 3 of them at $0.">
+<link rel="icon" href="data:,">
+<style>
+  :root {
+    --paper: #fbfaf7; --ink: #1c1b18; --soft: #625e55; --rule: #dcd8ce;
+    --link: #14507a; --down: #17663a; --up: #a3231c;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --paper: #171614; --ink: #ece9e1; --soft: #a49f93; --rule: #37342e;
+      --link: #8dc1ea; --down: #7ccb98; --up: #f0958c;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0 auto; max-width: 60rem; padding: 2.5rem 1.25rem 4rem;
+    background: var(--paper); color: var(--ink);
+    font: 1rem/1.55 system-ui, "Segoe UI", sans-serif;
+  }
+  header { border-bottom: 2px solid var(--ink); padding-bottom: 1.75rem; }
+  .site { margin: 0 0 2.25rem; font-weight: 650; }
+  .week { margin: 0; color: var(--soft); }
+  h1 { margin: .35rem 0 1rem; max-width: 24ch; font-size: clamp(1.9rem, 5vw, 2.9rem); line-height: 1.12; letter-spacing: -.02em; text-wrap: balance; }
+  h2 { margin: 3.25rem 0 .75rem; font-size: 1.45rem; line-height: 1.25; letter-spacing: -.01em; }
+  h3 { margin: 2rem 0 .1rem; font-size: 1.15rem; }
+  h4 { margin: 1.1rem 0 .3rem; font-size: 1rem; }
+  p { max-width: 68ch; }
+  a { color: var(--link); }
+  code { font: .8125rem/1.45 ui-monospace, "Cascadia Mono", Consolas, monospace; color: var(--soft); overflow-wrap: anywhere; }
+  .note, .usage { display: block; color: var(--soft); font-size: .875rem; }
+  p.note { margin-top: 0; }
+
+  table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+  th, td { width: 21%; padding: .6rem 1.25rem .6rem 0; text-align: left; vertical-align: top; font-weight: 400; }
+  th:first-child { width: auto; }
+  thead th { color: var(--soft); font-size: .875rem; border-bottom: 1px solid var(--ink); }
+  td:nth-child(2):last-child, th:nth-child(2):last-child { width: 40%; }
+  tbody { border-bottom: 1px solid var(--rule); }
+  tbody th code { display: block; }
+  .percent { width: 6rem; padding-right: 0; text-align: right; white-space: nowrap; }
+  .cheaper { color: var(--down); font-weight: 600; }
+  .dearer { color: var(--up); font-weight: 600; }
+
+  details { border-top: 1px solid var(--rule); }
+  details:last-of-type { border-bottom: 1px solid var(--rule); }
+  details[open] { padding-bottom: 1.5rem; }
+  summary { padding: .7rem 0; cursor: pointer; }
+  summary .note { display: inline; }
+  details h3 { margin-top: 1rem; }
+  footer { margin-top: 3.5rem; border-top: 2px solid var(--ink); padding-top: 1rem; color: var(--soft); font-size: .9375rem; }
+
+  /* On a phone, put the prices under the item instead of off the screen. */
+  @media (max-width: 40rem) {
+    thead { position: absolute; clip-path: inset(50%); }
+    table, tbody, tr, tbody th, td { display: block; width: auto !important; }
+    tbody { padding: .8rem 0; }
+    tbody th, td { padding: 0; }
+    tr + tr { margin-top: .9rem; }
+    td { margin-top: .3rem; text-align: left !important; }
+    [data-label]::before { content: attr(data-label) ": "; color: var(--soft); }
+    td:empty { display: none; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <p class="site">AWS price changes</p>
+  <p class="week">Week 51, 2026: 14 to 20 December 2026</p>
+  <h1>No existing price moved. 13 new items were listed, 3 of them at $0.</h1>
+  <p>Covers Glue, Athena, MWAA (Airflow), Step Functions, Redshift, S3 and CloudWatch in US East (N. Virginia), worked out from the
+    price lists AWS publishes.
+The last time an existing price moved was 17 July 2025.</p>
+</header>
+
+<main>
+<h2>This week</h2>
+<section>
+  <h3>CloudWatch, 17 December 2026</h3>
+  <p class="note">Applies from 1 December 2026.
+    AWS's own files: <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonCloudWatch/20261125150240/us-east-1/index.csv">before</a>, <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonCloudWatch/20261217171758/us-east-1/index.csv">after</a>.</p>
+  <h4>New</h4>
+  <table>
+  <thead>
+    <tr><th scope="col">What, in AWS's words</th><th scope="col">Price</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$20.00 per Month for CW:PM-FlowSubscriptionPaidMonthly</span>
+  <code>USE1-CW:PM-FlowSubscriptionPaidMonthly / PutResources</code>
+</th>
+
+      <td><div>$20.00 per month</div></td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.0094 per 1000000 Flow-Hour for CW:PM-Paid-1000000Flow-Hours</span>
+  <code>USE1-CW:PM-Paid-1000000Flow-Hours / PutResources</code>
+</th>
+
+      <td><div>$0.0094 per 1 million flow-hours</div></td>
+    </tr>
+  </tbody>
+</table>
+
+</section>
+
+<section>
+  <h3>Glue, 15 December 2026</h3>
+  <p class="note">Applies from 1 December 2026.
+    AWS's own files: <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AWSGlue/20261130201019/us-east-1/index.csv">before</a>, <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AWSGlue/20261215191914/us-east-1/index.csv">after</a>.</p>
+  <h4>New</h4>
+  <table>
+  <thead>
+    <tr><th scope="col">What, in AWS's words</th><th scope="col">Price</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.10 per GB-Mo for Catalog-Discovery-Storage-GB-Hour</span>
+  <code>USE1-Catalog-Discovery-Storage-GB-Hour / Storage</code>
+</th>
+
+      <td><div>$0.10 per GB-month</div></td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.000018 per Request for Catalog-Discovery-WriteRequest</span>
+  <code>USE1-Catalog-Discovery-WriteRequest / Request</code>
+</th>
+
+      <td><div>$0.018 per 1,000 requests</div></td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.0000225 per API Call for Catalog-Lineage-Post</span>
+  <code>USE1-Catalog-Lineage-Post / LineagePost</code>
+</th>
+
+      <td><div>$0.0225 per 1,000 API calls</div></td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.000007 per Request for Catalog-SearchRequest</span>
+  <code>USE1-Catalog-SearchRequest / Request</code>
+</th>
+
+      <td><div>$0.007 per 1,000 requests</div></td>
+    </tr>
+  </tbody>
+</table>
+
+  <p>Also new, listed at $0:
+<code>Global-Catalog-SearchRequest</code>.  </p>
+</section>
+
+<section>
+  <h3>S3, 14 December 2026</h3>
+  <p class="note">Applies from 1 December 2026.
+    AWS's own files: <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonS3/20261129213300/us-east-1/index.csv">before</a>, <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonS3/20261214230727/us-east-1/index.csv">after</a>.</p>
+  <h4>New</h4>
+  <table>
+  <thead>
+    <tr><th scope="col">What, in AWS's words</th><th scope="col">Price</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.0033 per GB - South America (Chile) InterRegion Outbound Base Data Transfer for MRAP to US East (N. Virginia)</span>
+  <code>SAW1-USE1-MRAP-Out-Bytes / MRAP-Dtransfer</code>
+</th>
+
+      <td><div>$0.0033 per GB</div></td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.015 per GB - South America (Chile) Data Transfer Out for Replication Time Control to US East (N. Virginia)</span>
+  <code>SAW1-USE1-S3RTC-Out-Bytes</code>
+</th>
+
+      <td><div>$0.015 per GB</div></td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.0033 per GB - South America (Chile) InterRegion Inbound Base Data Transfer for MRAP to US East (N. Virginia)</span>
+  <code>USE1-SAW1-MRAP-In-Bytes / MRAP-Dtransfer</code>
+</th>
+
+      <td><div>$0.0033 per GB</div></td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.015 per GB - US East (N. Virginia) Data Transfer Out for Replication Time Control to South America (Chile)</span>
+  <code>USE1-SAW1-S3RTC-Out-Bytes</code>
+</th>
+
+      <td><div>$0.015 per GB</div></td>
+    </tr>
+  </tbody>
+</table>
+
+  <p>Also new, listed at $0:
+<code>SAW1-USE1-S3RTC-In-Bytes</code>, <code>USE1-SAW1-S3RTC-In-Bytes</code>.  </p>
+</section>
+
+
+<h2>Earlier weeks with changes</h2>
+<p>The 12 months before this week. Weeks that are not listed had no changes.</p>
+<details>
+  <summary>30 November to 6 December 2026: 4 new items were listed.
+    <span class="note">Athena, Glue</span></summary>
+  <section>
+  <h3>Athena, 1 December 2026</h3>
+  <p class="note">Applies from 1 November 2026.
+    AWS's own files: <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonAthena/20260911124408/us-east-1/index.csv">before</a>, <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonAthena/20261201160306/us-east-1/index.csv">after</a>.</p>
+  <h4>New</h4>
+  <table>
+  <thead>
+    <tr><th scope="col">What, in AWS's words</th><th scope="col">Price</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.35 per DPU-Hour for QueryExecutionInDPUHours</span>
+  <code>USE1-QueryExecutionInDPUHours</code>
+</th>
+
+      <td><div>$0.35 per DPU-hour</div></td>
+    </tr>
+  </tbody>
+</table>
+
+</section>
+
+  <section>
+  <h3>Glue, 30 November 2026</h3>
+  <p class="note">Applies from 1 November 2026.
+    AWS's own files: <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AWSGlue/20261012185542/us-east-1/index.csv">before</a>, <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AWSGlue/20261130201019/us-east-1/index.csv">after</a>.</p>
+  <h4>New</h4>
+  <table>
+  <thead>
+    <tr><th scope="col">What, in AWS's words</th><th scope="col">Price</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.277 per Data Processing Unit-Hour for AWS Glue ETL Job Run Graviton Glue 6.0+</span>
+  <code>USE1-ETL-DPU-Hour-Graviton-Gen2 / Jobrun</code>
+</th>
+
+      <td><div>$0.277 per DPU-hour</div></td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.328 per Memory optimized Data Processing Unit-Hour for AWS Glue ETL Memory-Optimized Job Run Graviton Glue 6.0+</span>
+  <code>USE1-ETL-M-DPU-Hour-Graviton-Gen2 / Jobrun</code>
+</th>
+
+      <td><div>$0.328 per M-DPU-hour</div></td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.277 per Data Processing Unit-Hour for AWS Glue ETL Interactive Session Graviton Glue 6.0+</span>
+  <code>USE1-GlueInteractiveSession-DPU-Hour-Graviton-Gen2 / GlueInteractiveSession</code>
+</th>
+
+      <td><div>$0.277 per DPU-hour</div></td>
+    </tr>
+  </tbody>
+</table>
+
+</section>
+
+</details>
+<details>
+  <summary>23 to 29 November 2026: 7 new items were listed, 3 of them at $0.
+    <span class="note">S3, CloudWatch</span></summary>
+  <section>
+  <h3>S3, 29 November 2026</h3>
+  <p class="note">Applies from 1 November 2026.
+    AWS's own files: <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonS3/20261109154310/us-east-1/index.csv">before</a>, <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonS3/20261129213300/us-east-1/index.csv">after</a>.</p>
+  <h4>New</h4>
+  <table>
+  <thead>
+    <tr><th scope="col">What, in AWS's words</th><th scope="col">Price</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.01 per GB fee for bytes ingested with PutRows</span>
+  <code>Tables-PutRows-Ingested-Bytes</code>
+</th>
+
+      <td><div>$0.01 per GB</div></td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.20 per 1 million Objects for First 25B objects storageLens-S3TablesObjCount</span>
+  <code>USE1-StorageLens-S3TablesObjCount / StorageLens</code>
+</th>
+
+      <td><div>First 25 billion: $0.20 per 1 million objects</div><div>25 billion to 100 billion: $0.16 per 1 million objects</div><div>Over 100 billion: $0.12 per 1 million objects</div></td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.000000117 per GB fee for text bytes processed by S3 Vectors Query</span>
+  <code>Vectors-Query-ProcessedBytes-Text / QueryVectors</code>
+</th>
+
+      <td><div>$0.000000117 per GB</div></td>
+    </tr>
+  </tbody>
+</table>
+
+  <p>Also new, listed at $0:
+<code>USE1-StorageLensFreeTier-S3TablesObjCount</code>.  </p>
+</section>
+
+  <section>
+  <h3>CloudWatch, 25 November 2026</h3>
+  <p class="note">Applies from 1 November 2026.
+    AWS's own files: <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonCloudWatch/20261007115540/us-east-1/index.csv">before</a>, <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonCloudWatch/20261125150240/us-east-1/index.csv">after</a>.</p>
+  <h4>New</h4>
+  <table>
+  <thead>
+    <tr><th scope="col">What, in AWS's words</th><th scope="col">Price</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.08 per GigaByte for CW:OTEL:Bytes:AWS:Advanced</span>
+  <code>CW:OTEL:Bytes:AWS:Advanced</code>
+</th>
+
+      <td><div>$0.08 per GB</div></td>
+    </tr>
+  </tbody>
+</table>
+
+  <p>Also new, listed at $0:
+<code>USE1-CW:PM-FlowSubscriptionFree</code>, <code>USE1-CW:PM-Free-1000000Flow-Hours</code>.  </p>
+</section>
+
+</details>
+<details>
+  <summary>9 to 15 November 2026: 1 new item was listed.
+    <span class="note">S3</span></summary>
+  <section>
+  <h3>S3, 9 November 2026</h3>
+  <p class="note">Applies from 1 October 2026.
+    AWS's own files: <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonS3/20260928230416/us-east-1/index.csv">before</a>, <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonS3/20261109154310/us-east-1/index.csv">after</a>.</p>
+  <h4>New</h4>
+  <table>
+  <thead>
+    <tr><th scope="col">What, in AWS's words</th><th scope="col">Price</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$2.00 per 1 million Objects fee for syncing objects in tables migration</span>
+  <code>TableMigration-Sync-Objects</code>
+</th>
+
+      <td><div>$0.002 per 1,000 objects</div></td>
+    </tr>
+  </tbody>
+</table>
+
+</section>
+
+</details>
+<details>
+  <summary>2 to 8 November 2026: 1 new item was listed.
+    <span class="note">MWAA (Airflow)</span></summary>
+  <section>
+  <h3>MWAA (Airflow), 3 November 2026</h3>
+  <p class="note">Applies from 1 October 2026.
+    AWS's own files: <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonMWAA/20260911124456/us-east-1/index.csv">before</a>, <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonMWAA/20261103191121/us-east-1/index.csv">after</a>.</p>
+  <h4>New</h4>
+  <table>
+  <thead>
+    <tr><th scope="col">What, in AWS's words</th><th scope="col">Price</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">USD 0.08 per Hour for MWAA Serverless Customer Managed task</span>
+  <code>USE1-MWAA-Serverless-CustomerManaged</code>
+</th>
+
+      <td><div>$0.08 per hour</div></td>
+    </tr>
+  </tbody>
+</table>
+
+</section>
+
+</details>
+<details>
+  <summary>28 September to 4 October 2026: 4 new items were listed.
+    <span class="note">Glue</span></summary>
+  <section>
+  <h3>Glue, 1 October 2026</h3>
+  <p class="note">Applies from 1 August 2026.
+    AWS's own files: <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AWSGlue/20260720163839/us-east-1/index.csv">before</a>, <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AWSGlue/20261001231729/us-east-1/index.csv">after</a>.</p>
+  <h4>New</h4>
+  <table>
+  <thead>
+    <tr><th scope="col">What, in AWS's words</th><th scope="col">Price</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.308 per Data Processing Unit-Hour for AWS Glue ETL Job Run Glue 6.0+</span>
+  <code>USE1-ETL-DPU-Hour-Gen2 / Jobrun</code>
+</th>
+
+      <td><div>$0.308 per DPU-hour</div></td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.203 per Data Processing Unit-Hour for AWS Glue ETL Flex Job Run Glue 6.0+</span>
+  <code>USE1-ETL-Flex-DPU-Hour-Gen2 / FlexJobrun</code>
+</th>
+
+      <td><div>$0.203 per DPU-hour</div></td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.364 per Data Processing Unit-Hour for AWS Glue ETL Memory-Optimized Job Run Glue 6.0+</span>
+  <code>USE1-ETL-M-DPU-Hour-Gen2 / Jobrun</code>
+</th>
+
+      <td><div>$0.364 per DPU-hour</div></td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.308 per Data Processing Unit-Hour for AWS Glue ETL Interactive Session Glue 6.0+</span>
+  <code>USE1-GlueInteractiveSession-DPU-Hour-Gen2 / GlueInteractiveSession</code>
+</th>
+
+      <td><div>$0.308 per DPU-hour</div></td>
+    </tr>
+  </tbody>
+</table>
+
+</section>
+
+</details>
+<details>
+  <summary>21 to 27 September 2026: 4 new items were listed.
+    <span class="note">CloudWatch</span></summary>
+  <section>
+  <h3>CloudWatch, 22 September 2026</h3>
+  <p class="note">Applies from 1 September 2026.
+    AWS's own files: <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonCloudWatch/20260918142158/us-east-1/index.csv">before</a>, <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonCloudWatch/20260922021715/us-east-1/index.csv">after</a>.</p>
+  <h4>New</h4>
+  <table>
+  <thead>
+    <tr><th scope="col">What, in AWS's words</th><th scope="col">Price</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.50 per GB of USE1-DataProcessingOtel-Bytes</span>
+  <code>USE1-DataProcessingOtel-Bytes / PutLogEvents</code>
+</th>
+
+      <td><div>$0.50 per GB</div></td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.25 per GB of USE1-DataProcessingOtelEss-Bytes</span>
+  <code>USE1-DataProcessingOtelEss-Bytes / PutLogEvents</code>
+</th>
+
+      <td><div>$0.25 per GB</div></td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.25 per GB of USE1-DataProcessingOtelIA-Bytes</span>
+  <code>USE1-DataProcessingOtelIA-Bytes / PutLogEvents</code>
+</th>
+
+      <td><div>$0.25 per GB</div></td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.005 per GB of log data scanned by CloudWatch Log Analytics and CloudWatch Logs Insights queries - US East (N. Virginia)</span>
+  <code>USE1-Omni-DataScanned-Bytes / StartQuery</code>
+</th>
+
+      <td><div>$0.005 per GB</div></td>
+    </tr>
+  </tbody>
+</table>
+
+</section>
+
+</details>
+<details>
+  <summary>14 to 20 September 2026: 22 new items were listed, 1 of them at $0.
+    <span class="note">CloudWatch</span></summary>
+  <section>
+  <h3>CloudWatch, 18 September 2026</h3>
+  <p class="note">Applies from 1 August 2026.
+    AWS's own files: <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonCloudWatch/20260729191940/us-east-1/index.csv">before</a>, <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonCloudWatch/20260918142158/us-east-1/index.csv">after</a>.</p>
+  <h4>New</h4>
+  <table>
+  <thead>
+    <tr><th scope="col">What, in AWS's words</th><th scope="col">Price</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.00001 per API Call for CW:DatabaseInsights-API</span>
+  <code>USE1-CW:DatabaseInsights-API</code>
+</th>
+
+      <td><div>$0.01 per 1,000 API calls</div></td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.000021 per ACU-Hour for each additional month retention monitored by Database Insights (Standard Mode) for Aurora-MySQL Serverless</span>
+  <code>USE1-CW:DatabaseInsights-Standard-AMR-ACU-Hours / Aurora-MySQL:Serverless</code>
+  <span class="note">Same price for Aurora-PostgreSQL:Limitless and Aurora-PostgreSQL:Serverless.</span>
+</th>
+
+      <td><div>$0.000021 per ACU-hour</div></td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.000086 per vCPU-Hour for each additional month retention monitored by Database Insights (Standard Mode) for Aurora-MySQL Provisioned</span>
+  <code>USE1-CW:DatabaseInsights-Standard-AMR-vCPU-Hours / Aurora-MySQL:Provisioned</code>
+  <span class="note">Same price for Aurora-PostgreSQL:Provisioned, RDS-MariaDB:Provisioned, RDS-MySQL:Provisioned, RDS-Oracle:Provisioned, RDS-PostgreSQL:Provisioned and RDS-SQLServer:Provisioned.</span>
+</th>
+
+      <td><div>$0.000086 per vCPU-hour</div></td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.000513 per ACU-Hour for first month retention monitored by Database Insights (Standard Mode) for Aurora-MySQL Serverless</span>
+  <code>USE1-CW:DatabaseInsights-Standard-FMR-ACU-Hours / Aurora-MySQL:Serverless</code>
+  <span class="note">Same price for Aurora-PostgreSQL:Limitless and Aurora-PostgreSQL:Serverless.</span>
+</th>
+
+      <td><div>$0.000513 per ACU-hour</div></td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.002054 per vCPU-Hour for first month retention monitored by Database Insights (Standard Mode) for Aurora-MySQL Provisioned</span>
+  <code>USE1-CW:DatabaseInsights-Standard-FMR-vCPU-Hours / Aurora-MySQL:Provisioned</code>
+  <span class="note">Same price for Aurora-PostgreSQL:Provisioned, RDS-MariaDB:Provisioned, RDS-MySQL:Provisioned, RDS-Oracle:Provisioned, RDS-PostgreSQL:Provisioned and RDS-SQLServer:Provisioned.</span>
+</th>
+
+      <td><div>$0.002054 per vCPU-hour</div></td>
+    </tr>
+  </tbody>
+</table>
+
+  <p>Also new, listed at $0:
+<code>Global-CW:DatabaseInsights-API</code>.  </p>
+</section>
+
+</details>
+<details>
+  <summary>7 to 13 September 2026: 10 new items were listed, 2 of them at $0. 3 items got new contract options.
+    <span class="note">Redshift</span></summary>
+  <section>
+  <h3>Redshift, 11 September 2026</h3>
+  <p class="note">Applies from 1 June 2026 or 11 September 2026, depending on the item.
+    AWS's own files: <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonRedshift/20260512153025/us-east-1/index.csv">before</a>, <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonRedshift/20260911124505/us-east-1/index.csv">after</a>.</p>
+  <h4>New</h4>
+  <table>
+  <thead>
+    <tr><th scope="col">What, in AWS's words</th><th scope="col">Price</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.00253 per Redshift Concurrency Scaling rg.12xlarge Node-second</span>
+  <code>CS:rg.12xlarge</code>
+</th>
+
+      <td><div>$0.00253 per second</div></td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.00011 per Redshift Concurrency Scaling rg.large Node-second</span>
+  <code>CS:rg.large</code>
+</th>
+
+      <td><div>$0.00011 per second</div></td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$9.128 per Redshift RG rg.12xlarge Compute Node-hour (or partial hour)</span>
+  <code>Node:rg.12xlarge / RunComputeNode:0001</code>
+</th>
+
+      <td><div>$9.128 per hour</div><div>Reserved 1yr All Upfront: $52,774.40 upfront</div><div>Reserved 1yr No Upfront: $6.3896 per hour</div><div>Reserved 1yr Partial Upfront: $3.05787 per hour + $26,786.90 upfront</div><div>Reserved 3yr All Upfront: $89,956.30 upfront</div><div>Reserved 3yr No Upfront: $3.97068 per hour</div><div>Reserved 3yr Partial Upfront: $1.80278 per hour + $47,377.05 upfront</div></td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">Redshift, rg.4xlarge reserved instance applied</span>
+  <code>Node:rg.4xlarge / RunComputeNode:0001</code>
+</th>
+
+      <td><div>Reserved 1yr All Upfront: $17,591.47 upfront</div><div>Reserved 1yr Partial Upfront: $1.01926 per hour + $8,928.73 upfront</div><div>Reserved 3yr All Upfront: $29,985.20 upfront</div><div>Reserved 3yr Partial Upfront: $0.60091 per hour + $15,792.00 upfront</div></td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.3801 per Redshift RG rg.large Compute Node-hour (or partial hour)</span>
+  <code>Node:rg.large / RunComputeNode:0001</code>
+</th>
+
+      <td><div>$0.3801 per hour</div><div>Reserved 1yr All Upfront: $2,198.70 upfront</div><div>Reserved 1yr No Upfront: $0.26607 per hour</div><div>Reserved 1yr Partial Upfront: $0.1274 per hour + $1,115.80 upfront</div><div>Reserved 3yr All Upfront: $3,743.60 upfront</div><div>Reserved 3yr No Upfront: $0.16538 per hour</div><div>Reserved 3yr Partial Upfront: $0.07508 per hour + $1,973.30 upfront</div></td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">Redshift, rg.xlarge reserved instance applied</span>
+  <code>Node:rg.xlarge / RunComputeNode:0001</code>
+</th>
+
+      <td><div>Reserved 1yr All Upfront: $4,395.30 upfront</div><div>Reserved 1yr Partial Upfront: $0.25467 per hour + $2,230.90 upfront</div><div>Reserved 3yr All Upfront: $7,492.10 upfront</div><div>Reserved 3yr Partial Upfront: $0.15015 per hour + $3,945.90 upfront</div></td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.024 per GB-Mo for rg.12xlarge Redshift Managed Storage</span>
+  <code>RMS:rg.12xlarge</code>
+</th>
+
+      <td><div>$0.024 per GB-month</div></td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.024 per GB-Mo for rg.large Redshift Managed Storage</span>
+  <code>RMS:rg.large</code>
+</th>
+
+      <td><div>$0.024 per GB-month</div></td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.023 per GB-Mo for Redshift:PaidUniqueSnapshots:RG</span>
+  <code>USE1-Redshift:PaidUniqueSnapshots:RG</code>
+</th>
+
+      <td><div>$0.023 per GB-month</div></td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.023 per GB-Mo for Redshift:PaidUniqueSnapshots:Serverless</span>
+  <code>USE1-Redshift:PaidUniqueSnapshots:Serverless</code>
+</th>
+
+      <td><div>$0.023 per GB-month</div></td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">Redshift Serverless, redshift.serverless reserved instance applied</span>
+  <code>USE1-Redshift:ServerlessUsage / RunServerlessCompute:001</code>
+</th>
+
+      <td><div>Reserved 3yr All Upfront: $4,928.00 upfront</div></td>
+    </tr>
+  </tbody>
+</table>
+
+  <p>Also new, listed at $0:
+<code>CSFreeUsage:rg.12xlarge</code>, <code>CSFreeUsage:rg.large</code>.  </p>
+</section>
+
+</details>
+<details>
+  <summary>3 to 9 August 2026: 2 new items were listed.
+    <span class="note">S3</span></summary>
+  <section>
+  <h3>S3, 6 August 2026</h3>
+  <p class="note">Applies from 1 July 2026.
+    AWS's own files: <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonS3/20260618210942/us-east-1/index.csv">before</a>, <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonS3/20260806170011/us-east-1/index.csv">after</a>.</p>
+  <h4>New</h4>
+  <table>
+  <thead>
+    <tr><th scope="col">What, in AWS's words</th><th scope="col">Price</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.00113 per 1,000 PUT Requests/COPY/POST or LIST Requests to AWS Backup</span>
+  <code>Requests-BACKUP-Tier1</code>
+</th>
+
+      <td><div>$0.00113 per 1,000 requests</div></td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.00003 per 1,000 GET and All Other Requests to AWS Backup</span>
+  <code>Requests-BACKUP-Tier2</code>
+</th>
+
+      <td><div>$0.03 per 1 million requests</div></td>
+    </tr>
+  </tbody>
+</table>
+
+</section>
+
+</details>
+<details>
+  <summary>27 July to 2 August 2026: 3 new items were listed.
+    <span class="note">CloudWatch</span></summary>
+  <section>
+  <h3>CloudWatch, 29 July 2026</h3>
+  <p class="note">Applies from 1 July 2026.
+    AWS's own files: <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonCloudWatch/20260630183344/us-east-1/index.csv">before</a>, <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonCloudWatch/20260729191940/us-east-1/index.csv">after</a>.</p>
+  <h4>New</h4>
+  <table>
+  <thead>
+    <tr><th scope="col">What, in AWS's words</th><th scope="col">Price</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.05 per GB for CentralizedBytes</span>
+  <code>CentralizedBytes / MetricsCentralization</code>
+</th>
+
+      <td><div>$0.05 per GB</div></td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.006 per GB-Mo for TimedStorage-AIA-ByteHrs</span>
+  <code>USE1-TimedStorage-AIA-ByteHrs</code>
+</th>
+
+      <td><div>$0.006 per GB-month</div></td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.018 per GB-Mo for TimedStorage-IA-ByteHrs</span>
+  <code>USE1-TimedStorage-IA-ByteHrs</code>
+</th>
+
+      <td><div>$0.018 per GB-month</div></td>
+    </tr>
+  </tbody>
+</table>
+
+</section>
+
+</details>
+<details>
+  <summary>29 June to 5 July 2026: 6 new items were listed.
+    <span class="note">CloudWatch</span></summary>
+  <section>
+  <h3>CloudWatch, 30 June 2026</h3>
+  <p class="note">Applies from 15 June 2026.
+    AWS's own files: <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonCloudWatch/20260628141422/us-east-1/index.csv">before</a>, <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonCloudWatch/20260630183344/us-east-1/index.csv">after</a>.</p>
+  <h4>New</h4>
+  <table>
+  <thead>
+    <tr><th scope="col">What, in AWS's words</th><th scope="col">Price</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.10 per Alarm</span>
+  <code>CW:LogAlarmMonitorUsage</code>
+</th>
+
+      <td><div>$0.10 per Alarms</div></td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.50 per GigaByte for CW:OTEL:Bytes</span>
+  <code>CW:OTEL:Bytes</code>
+</th>
+
+      <td><div>$0.50 per GB</div></td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.50 per GigaByte for CW:OTEL:Bytes:AWS</span>
+  <code>CW:OTEL:Bytes:AWS</code>
+</th>
+
+      <td><div>$0.50 per GB</div></td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.08 per GigaByte for CW:OTEL:Bytes:EKS-CI</span>
+  <code>CW:OTEL:Bytes:EKS-CI</code>
+</th>
+
+      <td><div>$0.08 per GB</div></td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.00000001 per Samples Scanned for CW:PromQL:SamplesScanned</span>
+  <code>CW:PromQL:SamplesScanned</code>
+</th>
+
+      <td><div>$0.00000001 per Samples Scanned</div></td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.10 per Alarm</span>
+  <code>CW:PromQLAlarmMonitorUsage</code>
+</th>
+
+      <td><div>$0.10 per Alarms</div></td>
+    </tr>
+  </tbody>
+</table>
+
+</section>
+
+</details>
+<details>
+  <summary>15 to 21 June 2026: 6 new items were listed.
+    <span class="note">S3</span></summary>
+  <section>
+  <h3>S3, 18 June 2026</h3>
+  <p class="note">Applies from 1 June 2026.
+    AWS's own files: <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonS3/20260528222723/us-east-1/index.csv">before</a>, <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonS3/20260618210942/us-east-1/index.csv">after</a>.</p>
+  <h4>New</h4>
+  <table>
+  <thead>
+    <tr><th scope="col">What, in AWS's words</th><th scope="col">Price</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.023 per GB-Mo of Storage in Annotations</span>
+  <code>Annotation-TimedStorage-ByteHrs</code>
+</th>
+
+      <td><div>$0.023 per GB-month</div></td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.002 per GB per GB fee for bytes processed for S3 Metadata annotation table</span>
+  <code>Metadata-Annotation-Processed-Bytes</code>
+</th>
+
+      <td><div>$0.002 per GB</div></td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.005 per 1,000 Tier1 Annotation Requests</span>
+  <code>Requests-Annotation-Tier1</code>
+</th>
+
+      <td><div>$0.005 per 1,000 requests</div></td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.0004 per 1,000 Tier2 Annotation Requests</span>
+  <code>Requests-Annotation-Tier2</code>
+</th>
+
+      <td><div>$0.40 per 1 million requests</div></td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.000000391 per GB fee for bytes processed by S3 Vectors Query Tier 3</span>
+  <code>Vectors-Query-ProcessedBytes-Tier3 / QueryVectors</code>
+</th>
+
+      <td><div>$0.000000391 per GB</div></td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.01 per GB fee for bytes returned by S3 Vectors Query</span>
+  <code>Vectors-Query-Returned-Bytes / QueryVectors</code>
+</th>
+
+      <td><div>$0.01 per GB</div></td>
+    </tr>
+  </tbody>
+</table>
+
+</section>
+
+</details>
+<details>
+  <summary>11 to 17 May 2026: 10 new items were listed, 3 of them at $0.
+    <span class="note">Redshift</span></summary>
+  <section>
+  <h3>Redshift, 12 May 2026</h3>
+  <p class="note">Applies from 1 April 2026 or 12 May 2026, depending on the item.
+    AWS's own files: <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonRedshift/20260324034022/us-east-1/index.csv">before</a>, <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonRedshift/20260512153025/us-east-1/index.csv">after</a>.</p>
+  <h4>New</h4>
+  <table>
+  <thead>
+    <tr><th scope="col">What, in AWS's words</th><th scope="col">Price</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.00015 per Redshift Concurrency Scaling ra3.large Node-second</span>
+  <code>CS:ra3.large</code>
+</th>
+
+      <td><div>$0.00015 per second</div></td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.00084 per Redshift Concurrency Scaling rg.4xlarge Node-second</span>
+  <code>CS:rg.4xlarge</code>
+</th>
+
+      <td><div>$0.00084 per second</div></td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.00021 per Redshift Concurrency Scaling rg.xlarge Node-second</span>
+  <code>CS:rg.xlarge</code>
+</th>
+
+      <td><div>$0.00021 per second</div></td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$3.04267 per Redshift RG rg.4xlarge Compute Node-hour (or partial hour)</span>
+  <code>Node:rg.4xlarge / RunComputeNode:0001</code>
+</th>
+
+      <td><div>$3.04267 per hour</div><div>Reserved 1yr No Upfront: $2.12987 per hour</div><div>Reserved 3yr No Upfront: $1.32356 per hour</div></td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.7602 per Redshift RG rg.xlarge Compute Node-hour (or partial hour)</span>
+  <code>Node:rg.xlarge / RunComputeNode:0001</code>
+</th>
+
+      <td><div>$0.7602 per hour</div><div>Reserved 1yr No Upfront: $0.53214 per hour</div><div>Reserved 3yr No Upfront: $0.33075 per hour</div></td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.024 per GB-Mo for rg.4xlarge Redshift Managed Storage</span>
+  <code>RMS:rg.4xlarge</code>
+</th>
+
+      <td><div>$0.024 per GB-month</div></td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.024 per GB-Mo for rg.xlarge Redshift Managed Storage</span>
+  <code>RMS:rg.xlarge</code>
+</th>
+
+      <td><div>$0.024 per GB-month</div></td>
+    </tr>
+  </tbody>
+</table>
+
+  <p>Also new, listed at $0:
+<code>CSFreeUsage:ra3.large</code>, <code>CSFreeUsage:rg.4xlarge</code>, <code>CSFreeUsage:rg.xlarge</code>.  </p>
+</section>
+
+</details>
+<details>
+  <summary>6 to 12 April 2026: 3 new items were listed.
+    <span class="note">S3</span></summary>
+  <section>
+  <h3>S3, 7 April 2026</h3>
+  <p class="note">Applies from 1 March 2026.
+    AWS's own files: <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonS3/20260223232215/us-east-1/index.csv">before</a>, <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonS3/20260407165338/us-east-1/index.csv">after</a>.</p>
+  <h4>New</h4>
+  <table>
+  <thead>
+    <tr><th scope="col">What, in AWS's words</th><th scope="col">Price</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">USD 0.03 per GB for USE1-Files-Read</span>
+  <code>USE1-Files-Read / Read</code>
+</th>
+
+      <td><div>$0.03 per GB</div></td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.30 per GB-Mo of Storage in Files</span>
+  <code>USE1-Files-TimedStorage-ByteHrs / Storage</code>
+</th>
+
+      <td><div>$0.30 per GB-month</div></td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">USD 0.06 per GB for USE1-Files-Write</span>
+  <code>USE1-Files-Write / Write</code>
+</th>
+
+      <td><div>$0.06 per GB</div></td>
+    </tr>
+  </tbody>
+</table>
+
+</section>
+
+</details>
+<details>
+  <summary>2 to 8 March 2026: 1 item got new contract options.
+    <span class="note">Redshift</span></summary>
+  <section>
+  <h3>Redshift, 3 March 2026</h3>
+  <p class="note">
+    AWS's own files: <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonRedshift/20260108030351/us-east-1/index.csv">before</a>, <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonRedshift/20260303221445/us-east-1/index.csv">after</a>.</p>
+  <h4>New</h4>
+  <table>
+  <thead>
+    <tr><th scope="col">What, in AWS's words</th><th scope="col">Price</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">Redshift Serverless, redshift.serverless reserved instance applied</span>
+  <code>USE1-Redshift:ServerlessUsage / RunServerlessCompute:001</code>
+</th>
+
+      <td><div>Reserved 3yr No Upfront: $0.2063 per RPU-hour</div></td>
+    </tr>
+  </tbody>
+</table>
+
+</section>
+
+</details>
+<details>
+  <summary>12 to 18 January 2026: 1 new item was listed.
+    <span class="note">MWAA (Airflow)</span></summary>
+  <section>
+  <h3>MWAA (Airflow), 16 January 2026</h3>
+  <p class="note">Applies from 1 November 2025.
+    AWS's own files: <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonMWAA/20251015154837/us-east-1/index.csv">before</a>, <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonMWAA/20260116013127/us-east-1/index.csv">after</a>.</p>
+  <h4>New</h4>
+  <table>
+  <thead>
+    <tr><th scope="col">What, in AWS's words</th><th scope="col">Price</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">USD 0.08 per Hour for MWAA Serverless AWS Managed task</span>
+  <code>USE1-MWAA-Serverless-AWSManaged</code>
+</th>
+
+      <td><div>$0.08 per hour</div></td>
+    </tr>
+  </tbody>
+</table>
+
+</section>
+
+</details>
+
+<h2>Every price that moved since 9 December 2015</h2>
+<p>35 prices fell. None rose.  A cheaper option can also arrive as a new item while the old price stays put. Glue 6.0 did that in October
+  2026: its ETL jobs were listed at $0.308 per DPU-hour, and the $0.44 item stayed. So read the new items too.</p>
+<section>
+  <h3>S3, 17 July 2025</h3>
+  <p class="note">Applies from 1 July 2025.
+    AWS's own files: <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonS3/20250626230115/us-east-1/index.csv">before</a>, <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonS3/20250717165314/us-east-1/index.csv">after</a>.</p>
+  <table>
+  <thead>
+    <tr>
+      <th scope="col">What, in AWS's words</th>
+      <th scope="col">Before</th>
+      <th scope="col">After</th>
+      <th scope="col" class="percent">Change</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.002 per 1,000 objects compacted in S3 Table Buckets</span>
+  <code>Tables-CompactedObjects</code>
+</th>
+
+      <td><span data-label="Before">$0.004 per 1,000 objects</span></td>
+      <td><span data-label="After">$0.002 per 1,000 objects</span></td>
+      <td class="percent cheaper">−50.0%</td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.005 per GB fee for bytes processed for compaction in S3 Table Buckets</span>
+  <code>Tables-ProcessedBytes</code>
+</th>
+
+      <td><span data-label="Before">$0.05 per GB</span></td>
+      <td><span data-label="After">$0.005 per GB</span></td>
+      <td class="percent cheaper">−90.0%</td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.002 per 1,000 objects compacted with sort or Z-order in S3 Table Buckets</span>
+  <code>Tables-SortCompactedObjects</code>
+  <span class="note">First listed only 20 days earlier, so this may be a correction.</span>
+</th>
+
+      <td><span data-label="Before">$0.004 per 1,000 objects</span></td>
+      <td><span data-label="After">$0.002 per 1,000 objects</span></td>
+      <td class="percent cheaper">−50.0%</td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.01 per GB fee for bytes processed for sort or Z-order compaction in S3 Table Buckets</span>
+  <code>Tables-SortProcessedBytes</code>
+  <span class="note">First listed only 20 days earlier, so this may be a correction.</span>
+</th>
+
+      <td><span data-label="Before">$0.05 per GB</span></td>
+      <td><span data-label="After">$0.01 per GB</span></td>
+      <td class="percent cheaper">−80.0%</td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.30 per 1 million updates processed for S3 Metadata</span>
+  <code>USE1-Metadata-Updates</code>
+</th>
+
+      <td><span data-label="Before">$0.45 per 1 million updates</span></td>
+      <td><span data-label="After">$0.30 per 1 million updates</span></td>
+      <td class="percent cheaper">−33.3%</td>
+    </tr>
+  </tbody>
+</table>
+
+</section>
+
+<section>
+  <h3>S3, 10 April 2025</h3>
+  <p class="note">
+    AWS's own files: <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonS3/20250408215309/us-east-1/index.csv">before</a>, <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonS3/20250410204625/us-east-1/index.csv">after</a>.</p>
+  <table>
+  <thead>
+    <tr>
+      <th scope="col">What, in AWS's words</th>
+      <th scope="col">Before</th>
+      <th scope="col">After</th>
+      <th scope="col" class="percent">Change</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.00113 per 1,000 PUT Requests/COPY/POST or LIST Requests to Express One Zone</span>
+  <code>Requests-XZ-Tier1</code>
+</th>
+
+      <td><span data-label="Before">$0.0025 per 1,000 requests</span></td>
+      <td><span data-label="After">$0.00113 per 1,000 requests</span></td>
+      <td class="percent cheaper">−54.8%</td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.00003 per 1,000 GET and All Other Requests to Express One Zone</span>
+  <code>Requests-XZ-Tier2</code>
+</th>
+
+      <td><span data-label="Before">$0.20 per 1 million requests</span></td>
+      <td><span data-label="After">$0.03 per 1 million requests</span></td>
+      <td class="percent cheaper">−85.0%</td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.0006 per GB for Object Retrieval in Express One Zone</span>
+  <code>Retrieval-XZ</code>
+</th>
+
+      <td><span data-label="Before">$0.0015 per GB</span></td>
+      <td><span data-label="After">$0.0006 per GB</span></td>
+      <td class="percent cheaper">−60.0%</td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.11 per GB-Mo of Storage in Express One Zone</span>
+  <code>TimedStorage-XZ-ByteHrs</code>
+</th>
+
+      <td><span data-label="Before">$0.16 per GB-month</span></td>
+      <td><span data-label="After">$0.11 per GB-month</span></td>
+      <td class="percent cheaper">−31.2%</td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.0032 per GB for Object Upload in Express One Zone</span>
+  <code>Upload-XZ</code>
+</th>
+
+      <td><span data-label="Before">$0.008 per GB</span></td>
+      <td><span data-label="After">$0.0032 per GB</span></td>
+      <td class="percent cheaper">−60.0%</td>
+    </tr>
+  </tbody>
+</table>
+
+</section>
+
+<section>
+  <h3>S3, 31 March 2025</h3>
+  <p class="note">Applies from 1 March 2025.
+    AWS's own files: <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonS3/20250304195059/us-east-1/index.csv">before</a>, <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonS3/20250331190430/us-east-1/index.csv">after</a>.</p>
+  <table>
+  <thead>
+    <tr>
+      <th scope="col">What, in AWS's words</th>
+      <th scope="col">Before</th>
+      <th scope="col">After</th>
+      <th scope="col" class="percent">Change</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.0065 per 10,000 Tags per month</span>
+  <code>TagStorage-TagHrs</code>
+</th>
+
+      <td><span data-label="Before">$1.00 per 1 million tag-months</span></td>
+      <td><span data-label="After">$0.65 per 1 million tag-months</span></td>
+      <td class="percent cheaper">−35.0%</td>
+    </tr>
+  </tbody>
+</table>
+
+</section>
+
+<section>
+  <h3>S3, 23 January 2023</h3>
+  <p class="note">Applies from 1 January 2023.
+    AWS's own files: <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonS3/20221222191441/us-east-1/index.csv">before</a>, <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonS3/20230123170643/us-east-1/index.csv">after</a>.</p>
+  <table>
+  <thead>
+    <tr>
+      <th scope="col">What, in AWS's words</th>
+      <th scope="col">Before</th>
+      <th scope="col">After</th>
+      <th scope="col" class="percent">Change</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row" rowspan="2">
+  <span class="title">$0.20 per MM objects per monthfor the first 25B objects for Storage Lens to US East (N. Virginia)</span>
+  <code>USE1-StorageLens-ObjCount / StorageLens</code>
+</th>
+
+      <td><span class="usage">25 billion to 100 billion</span><span data-label="Before">$0.20 per 1 million objects</span></td>
+      <td><span data-label="After">$0.16 per 1 million objects</span></td>
+      <td class="percent cheaper">−20.0%</td>
+    </tr>
+    <tr>
+      <td><span class="usage">Over 100 billion</span><span data-label="Before">$0.20 per 1 million objects</span></td>
+      <td><span data-label="After">$0.12 per 1 million objects</span></td>
+      <td class="percent cheaper">−40.0%</td>
+    </tr>
+  </tbody>
+</table>
+
+</section>
+
+<section>
+  <h3>Redshift, 12 July 2022</h3>
+  <p class="note">Applies from 1 July 2022.
+    AWS's own files: <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonRedshift/20220615170452/us-east-1/index.csv">before</a>, <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonRedshift/20220712124634/us-east-1/index.csv">after</a>.</p>
+  <table>
+  <thead>
+    <tr>
+      <th scope="col">What, in AWS's words</th>
+      <th scope="col">Before</th>
+      <th scope="col">After</th>
+      <th scope="col" class="percent">Change</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.375 per RPU-Hr for Redshift serverless usage</span>
+  <code>USE1-Redshift:ServerlessUsage / RunServerlessCompute:001</code>
+</th>
+
+      <td><span data-label="Before">$0.50 per RPU-hour</span></td>
+      <td><span data-label="After">$0.375 per RPU-hour</span></td>
+      <td class="percent cheaper">−25.0%</td>
+    </tr>
+  </tbody>
+</table>
+
+</section>
+
+<section>
+  <h3>S3, 13 December 2021</h3>
+  <p class="note">Applies from 1 December 2021.
+    AWS's own files: <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonS3/20211130201043/us-east-1/index.csv">before</a>, <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonS3/20211213210357/us-east-1/index.csv">after</a>.</p>
+  <table>
+  <thead>
+    <tr>
+      <th scope="col">What, in AWS's words</th>
+      <th scope="col">Before</th>
+      <th scope="col">After</th>
+      <th scope="col" class="percent">Change</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.00 per GB - Bulk retrieval</span>
+  <code>Bulk-Retrieval-Bytes / RestoreObject</code>
+</th>
+
+      <td><span data-label="Before">$0.0025 per GB</span></td>
+      <td><span data-label="After">$0.00 per GB</span></td>
+      <td class="percent cheaper">now free</td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.0036 per GB/month prorated for Glacier Early Delete</span>
+  <code>EarlyDelete-ByteHrs</code>
+</th>
+
+      <td><span data-label="Before">$0.004 per GB-month</span></td>
+      <td><span data-label="After">$0.0036 per GB-month</span></td>
+      <td class="percent cheaper">−10.0%</td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.00 per 1,000 - Bulk Glacier requests</span>
+  <code>Requests-Tier5</code>
+</th>
+
+      <td><span data-label="Before">$0.025 per 1,000 requests</span></td>
+      <td><span data-label="After">$0.00 per 1,000 requests</span></td>
+      <td class="percent cheaper">now free</td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.0036 per GB / month of storage used - Amazon Glacier</span>
+  <code>TimedStorage-GlacierByteHrs</code>
+</th>
+
+      <td><span data-label="Before">$0.004 per GB-month</span></td>
+      <td><span data-label="After">$0.0036 per GB-month</span></td>
+      <td class="percent cheaper">−10.0%</td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.0036 per Gigabyte Month for TimedStorage-INT-AA-ByteHrs:IntelligentTieringAAStorage</span>
+  <code>TimedStorage-INT-AA-ByteHrs</code>
+</th>
+
+      <td><span data-label="Before">$0.004 per GB-month</span></td>
+      <td><span data-label="After">$0.0036 per GB-month</span></td>
+      <td class="percent cheaper">−10.0%</td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.0036 per Gigabyte Month for TimedStorage-INT-AA-ByteHrs:INTAAObjectOverhead</span>
+  <code>TimedStorage-INT-AA-ByteHrs / INTAAObjectOverhead</code>
+</th>
+
+      <td><span data-label="Before">$0.004 per GB-month</span></td>
+      <td><span data-label="After">$0.0036 per GB-month</span></td>
+      <td class="percent cheaper">−10.0%</td>
+    </tr>
+  </tbody>
+</table>
+
+</section>
+
+<section>
+  <h3>S3, 18 March 2021</h3>
+  <p class="note">Applies from 1 March 2021.
+    AWS's own files: <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonS3/20210304163753/us-east-1/index.csv">before</a>, <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonS3/20210318171314/us-east-1/index.csv">after</a>.</p>
+  <table>
+  <thead>
+    <tr>
+      <th scope="col">What, in AWS's words</th>
+      <th scope="col">Before</th>
+      <th scope="col">After</th>
+      <th scope="col" class="percent">Change</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.03 per 1,000 CompleteMultipartUpload requests to Glacier</span>
+  <code>Requests-GLACIER-Tier1 / CompleteMultipartUpload</code>
+</th>
+
+      <td><span data-label="Before">$0.05 per 1,000 requests</span></td>
+      <td><span data-label="After">$0.03 per 1,000 requests</span></td>
+      <td class="percent cheaper">−40.0%</td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.03 per 1,000 CompleteMultipartUpload for Replication to Glacier</span>
+  <code>Requests-GLACIER-Tier1 / CompleteMultipartUploadForRepl</code>
+</th>
+
+      <td><span data-label="Before">$0.05 per 1,000 requests</span></td>
+      <td><span data-label="After">$0.03 per 1,000 requests</span></td>
+      <td class="percent cheaper">−40.0%</td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.03 per 1,000 CompleteMultipartUpload for Replication Time Control to Glacier</span>
+  <code>Requests-GLACIER-Tier1 / CompleteMultipartUploadReplTime</code>
+</th>
+
+      <td><span data-label="Before">$0.05 per 1,000 requests</span></td>
+      <td><span data-label="After">$0.03 per 1,000 requests</span></td>
+      <td class="percent cheaper">−40.0%</td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.03 per 1,000 CopyObject requests to Glacier</span>
+  <code>Requests-GLACIER-Tier1 / CopyObject</code>
+</th>
+
+      <td><span data-label="Before">$0.05 per 1,000 requests</span></td>
+      <td><span data-label="After">$0.03 per 1,000 requests</span></td>
+      <td class="percent cheaper">−40.0%</td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.03 per 1,000 PostObject requests to Glacier</span>
+  <code>Requests-GLACIER-Tier1 / PostObject</code>
+</th>
+
+      <td><span data-label="Before">$0.05 per 1,000 requests</span></td>
+      <td><span data-label="After">$0.03 per 1,000 requests</span></td>
+      <td class="percent cheaper">−40.0%</td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.03 per 1,000 PutObject requests to Glacier</span>
+  <code>Requests-GLACIER-Tier1 / PutObject</code>
+</th>
+
+      <td><span data-label="Before">$0.05 per 1,000 requests</span></td>
+      <td><span data-label="After">$0.03 per 1,000 requests</span></td>
+      <td class="percent cheaper">−40.0%</td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.03 per 1,000 PUT for Replication to Glacier</span>
+  <code>Requests-GLACIER-Tier1 / PutObjectForRepl</code>
+</th>
+
+      <td><span data-label="Before">$0.05 per 1,000 requests</span></td>
+      <td><span data-label="After">$0.03 per 1,000 requests</span></td>
+      <td class="percent cheaper">−40.0%</td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.03 per 1,000 PUT for Replication Time Control to Glacier</span>
+  <code>Requests-GLACIER-Tier1 / PutObjectReplTime</code>
+</th>
+
+      <td><span data-label="Before">$0.05 per 1,000 requests</span></td>
+      <td><span data-label="After">$0.03 per 1,000 requests</span></td>
+      <td class="percent cheaper">−40.0%</td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.03 per 1,000 Glacier Requests</span>
+  <code>Requests-Tier3 / S3-GlacierTransition</code>
+</th>
+
+      <td><span data-label="Before">$0.05 per 1,000 requests</span></td>
+      <td><span data-label="After">$0.03 per 1,000 requests</span></td>
+      <td class="percent cheaper">−40.0%</td>
+    </tr>
+  </tbody>
+</table>
+
+</section>
+
+<section>
+  <h3>S3, 18 November 2020</h3>
+  <p class="note">Applies from 1 November 2020.
+    AWS's own files: <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonS3/20201028170622/us-east-1/index.csv">before</a>, <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonS3/20201118184739/us-east-1/index.csv">after</a>.</p>
+  <table>
+  <thead>
+    <tr>
+      <th scope="col">What, in AWS's words</th>
+      <th scope="col">Before</th>
+      <th scope="col">After</th>
+      <th scope="col" class="percent">Change</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.004 per Gigabyte Month for TimedStorage-INT-AA-ByteHrs:INTAAObjectOverhead</span>
+  <code>USE1-TimedStorage-INT-AA-ByteHrs / INTAAObjectOverhead</code>
+  <span class="note">First listed only 21 days earlier, so this may be a correction.</span>
+</th>
+
+      <td><span data-label="Before">$0.021 per GB-month</span></td>
+      <td><span data-label="After">$0.004 per GB-month</span></td>
+      <td class="percent cheaper">−81.0%</td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.00099 per Gigabyte Month for TimedStorage-INT-DAA-ByteHrs:INTDAAObjectOverhead</span>
+  <code>USE1-TimedStorage-INT-DAA-ByteHrs / INTDAAObjectOverhead</code>
+  <span class="note">First listed only 21 days earlier, so this may be a correction.</span>
+</th>
+
+      <td><span data-label="Before">$0.021 per GB-month</span></td>
+      <td><span data-label="After">$0.00099 per GB-month</span></td>
+      <td class="percent cheaper">−95.3%</td>
+    </tr>
+  </tbody>
+</table>
+
+</section>
+
+<section>
+  <h3>Redshift, 21 February 2020</h3>
+  <p class="note">Applies from 1 February 2020.
+    AWS's own files: <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonRedshift/20200212234616/us-east-1/index.csv">before</a>, <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonRedshift/20200221001432/us-east-1/index.csv">after</a>.</p>
+  <table>
+  <thead>
+    <tr>
+      <th scope="col">What, in AWS's words</th>
+      <th scope="col">Before</th>
+      <th scope="col">After</th>
+      <th scope="col" class="percent">Change</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row" rowspan="6">
+  <span class="title">$0.023 per GB-month of snapshot storage exceeding free allocation - first 50 TB/month of storage used</span>
+  <code>Redshift:PaidSnapshots</code>
+</th>
+
+      <td><span class="usage">First 1 TB</span><span data-label="Before">$0.03 per GB-month</span></td>
+      <td><span data-label="After">$0.023 per GB-month</span></td>
+      <td class="percent cheaper">−23.3%</td>
+    </tr>
+    <tr>
+      <td><span class="usage">1 TB to 50 TB</span><span data-label="Before">$0.0295 per GB-month</span></td>
+      <td><span data-label="After">$0.023 per GB-month</span></td>
+      <td class="percent cheaper">−22.0%</td>
+    </tr>
+    <tr>
+      <td><span class="usage">50 TB to 500 TB</span><span data-label="Before">$0.029 per GB-month</span></td>
+      <td><span data-label="After">$0.022 per GB-month</span></td>
+      <td class="percent cheaper">−24.1%</td>
+    </tr>
+    <tr>
+      <td><span class="usage">500 TB to 1,000 TB</span><span data-label="Before">$0.0285 per GB-month</span></td>
+      <td><span data-label="After">$0.021 per GB-month</span></td>
+      <td class="percent cheaper">−26.3%</td>
+    </tr>
+    <tr>
+      <td><span class="usage">1,000 TB to 5,000 TB</span><span data-label="Before">$0.028 per GB-month</span></td>
+      <td><span data-label="After">$0.021 per GB-month</span></td>
+      <td class="percent cheaper">−25.0%</td>
+    </tr>
+    <tr>
+      <td><span class="usage">Over 5,000 TB</span><span data-label="Before">$0.0275 per GB-month</span></td>
+      <td><span data-label="After">$0.021 per GB-month</span></td>
+      <td class="percent cheaper">−23.6%</td>
+    </tr>
+  </tbody>
+</table>
+
+</section>
+
+<section>
+  <h3>S3, 12 December 2016</h3>
+  <p class="note">Applies from 1 December 2016.
+    AWS's own files: <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonS3/20161015000153/us-east-1/index.csv">before</a>, <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonS3/20161212202051/us-east-1/index.csv">after</a>.</p>
+  <table>
+  <thead>
+    <tr>
+      <th scope="col">What, in AWS's words</th>
+      <th scope="col">Before</th>
+      <th scope="col">After</th>
+      <th scope="col" class="percent">Change</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.012 per GB - Glacier Early Delete</span>
+  <code>EarlyDelete-ByteHrs</code>
+</th>
+
+      <td><span data-label="Before">$0.007 per GB-month</span></td>
+      <td><span data-label="After">$0.004 per GB-month</span></td>
+      <td class="percent cheaper">−42.9%</td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.0067 per GB - Glacier Restore Fee (US)</span>
+  <code>Peak-Restore-Bytes-Delta</code>
+</th>
+
+      <td><span data-label="Before">$0.01 per GB</span></td>
+      <td><span data-label="After">$0.0067 per GB</span></td>
+      <td class="percent cheaper">−33.0%</td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row" rowspan="6">
+  <span class="title">$0.023 per GB - first 50 TB / month of storage used</span>
+  <code>TimedStorage-ByteHrs</code>
+</th>
+
+      <td><span class="usage">First 1 TB</span><span data-label="Before">$0.03 per GB-month</span></td>
+      <td><span data-label="After">$0.023 per GB-month</span></td>
+      <td class="percent cheaper">−23.3%</td>
+    </tr>
+    <tr>
+      <td><span class="usage">1 TB to 50 TB</span><span data-label="Before">$0.0295 per GB-month</span></td>
+      <td><span data-label="After">$0.023 per GB-month</span></td>
+      <td class="percent cheaper">−22.0%</td>
+    </tr>
+    <tr>
+      <td><span class="usage">50 TB to 500 TB</span><span data-label="Before">$0.029 per GB-month</span></td>
+      <td><span data-label="After">$0.022 per GB-month</span></td>
+      <td class="percent cheaper">−24.1%</td>
+    </tr>
+    <tr>
+      <td><span class="usage">500 TB to 1,000 TB</span><span data-label="Before">$0.0285 per GB-month</span></td>
+      <td><span data-label="After">$0.021 per GB-month</span></td>
+      <td class="percent cheaper">−26.3%</td>
+    </tr>
+    <tr>
+      <td><span class="usage">1,000 TB to 5,000 TB</span><span data-label="Before">$0.028 per GB-month</span></td>
+      <td><span data-label="After">$0.021 per GB-month</span></td>
+      <td class="percent cheaper">−25.0%</td>
+    </tr>
+    <tr>
+      <td><span class="usage">Over 5,000 TB</span><span data-label="Before">$0.0275 per GB-month</span></td>
+      <td><span data-label="After">$0.021 per GB-month</span></td>
+      <td class="percent cheaper">−23.6%</td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.004 per GB / month of storage used - Amazon Glacier</span>
+  <code>TimedStorage-GlacierByteHrs</code>
+</th>
+
+      <td><span data-label="Before">$0.007 per GB-month</span></td>
+      <td><span data-label="After">$0.004 per GB-month</span></td>
+      <td class="percent cheaper">−42.9%</td>
+    </tr>
+  </tbody>
+</table>
+
+</section>
+
+
+<h2>What is not counted, and why</h2>
+<p>Here the number changed together with the item's ID or its unit. That looks like AWS correcting its own list,
+  so it is not counted as a price move.</p>
+<section>
+  <h3>S3, 15 June 2024</h3>
+  <p class="note">Applies from 1 June 2024.
+    AWS's own files: <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonS3/20240213164049/us-east-1/index.csv">before</a>, <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonS3/20240615001341/us-east-1/index.csv">after</a>.</p>
+  <table>
+  <thead>
+    <tr>
+      <th scope="col">What, in AWS's words</th>
+      <th scope="col">Before</th>
+      <th scope="col">After</th>
+      <th scope="col" class="percent">Change</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.0004 per 1,000 Requests for AdditionalRequest-INT:RestoreObject</span>
+  <code>AdditionalRequest-INT / RestoreObject</code>
+</th>
+
+      <td><span data-label="Before">$400.00 per 1 million requests</span></td>
+      <td><span data-label="After">$0.40 per 1 million requests</span></td>
+      <td class="percent unclear">−99.9%</td>
+    </tr>
+  </tbody>
+</table>
+
+</section>
+
+<p>These are the same item at the same price. AWS only gave it a new ID or a new unit label, which a simple
+  comparison would report as one item removed and one added.</p>
+<details>
+  <summary>Show them</summary>
+  <section>
+  <h3>Glue, 30 November 2026</h3>
+  <p class="note">Applies from 1 November 2026.
+    AWS's own files: <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AWSGlue/20261012185542/us-east-1/index.csv">before</a>, <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AWSGlue/20261130201019/us-east-1/index.csv">after</a>.</p>
+  <h4>Same item, new unit label</h4>
+  <table>
+  <thead>
+    <tr><th scope="col">What, in AWS's words</th><th scope="col">Price</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.364 per Memory optimized Data Processing Unit-Hour for AWS Glue ETL Memory-Optimized Job Run Glue 6.0+</span>
+  <code>USE1-ETL-M-DPU-Hour-Gen2 / Jobrun</code>
+  <span class="note">Unit label changed from DPU-Hour to M-DPU-Hour.</span>
+</th>
+
+      <td><div>$0.364 per M-DPU-hour</div></td>
+    </tr>
+  </tbody>
+</table>
+
+</section>
+
+  <section>
+  <h3>S3, 22 October 2025</h3>
+  <p class="note">Applies from 1 October 2025.
+    AWS's own files: <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonS3/20250828194334/us-east-1/index.csv">before</a>, <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonS3/20251022211455/us-east-1/index.csv">after</a>.</p>
+  <h4>Same item, new ID</h4>
+  <table>
+  <thead>
+    <tr><th scope="col">What, in AWS's words</th><th scope="col">Price</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.055 per 1,000 Tier1 Vectors API Requests</span>
+  <code>Vectors-Request-Tier1</code>
+  <span class="note">New ID TH43ZXH75AC5F7PY, was FQZ9J7GP42RKU5WG.</span>
+</th>
+
+      <td><div>$0.055 per 1,000 requests</div></td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.055 per 1,000 Tier2 Vectors API Requests</span>
+  <code>Vectors-Request-Tier2</code>
+  <span class="note">New ID 2BQUMRDD22MFPN2J, was JNH32X46CG2MSBMY.</span>
+</th>
+
+      <td><div>$0.055 per 1,000 requests</div></td>
+    </tr>
+  </tbody>
+</table>
+
+</section>
+
+  <section>
+  <h3>S3, 1 August 2023</h3>
+  <p class="note">Applies from 1 July 2023.
+    AWS's own files: <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonS3/20230613172314/us-east-1/index.csv">before</a>, <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonS3/20230801012612/us-east-1/index.csv">after</a>.</p>
+  <h4>Same item, new ID</h4>
+  <table>
+  <thead>
+    <tr><th scope="col">What, in AWS's words</th><th scope="col">Price</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.003 per GB flat fee for all bytes encrypted using Dual-Layer Server-Side Encryption</span>
+  <code>S3DSSE-In-Bytes</code>
+  <span class="note">New ID 5Y28K4GEQUH6DRHM, was KR4KNYBRDRN99GJ4.</span>
+</th>
+
+      <td><div>$0.003 per GB</div></td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.003 per GB flat fee for all bytes decrypted using Dual-Layer Server-Side Encryption</span>
+  <code>S3DSSE-Out-Bytes</code>
+  <span class="note">New ID HEFSVYSVWFZJK4X6, was BN6DSX3W4KRU5QFC.</span>
+</th>
+
+      <td><div>$0.003 per GB</div></td>
+    </tr>
+  </tbody>
+</table>
+
+</section>
+
+  <section>
+  <h3>CloudWatch, 31 May 2022</h3>
+  <p class="note">Applies from 1 March 2022.
+    AWS's own files: <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonCloudWatch/20220225171708/us-east-1/index.csv">before</a>, <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonCloudWatch/20220531214604/us-east-1/index.csv">after</a>.</p>
+  <h4>Same item, new ID</h4>
+  <table>
+  <thead>
+    <tr><th scope="col">What, in AWS's words</th><th scope="col">Price</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$7.50 per million Evidently Analysis Units</span>
+  <code>USE1-CW:Evidently-eau / evidently</code>
+  <span class="note">New ID QJW2KXZA8THY9MBX, was RDEVKGYCMJ99HHW3.</span>
+</th>
+
+      <td><div>$0.0075 per 1,000 units</div></td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$5.00 per million Evidently events</span>
+  <code>USE1-CW:Evidently-event / evidently</code>
+  <span class="note">New ID BVBJDSKGFQUW2SCP, was WYCVGT5NU46SFPEN.</span>
+</th>
+
+      <td><div>$0.005 per 1,000 events</div></td>
+    </tr>
+  </tbody>
+</table>
+
+</section>
+
+  <section>
+  <h3>S3, 18 May 2022</h3>
+  <p class="note">Applies from 1 May 2022.
+    AWS's own files: <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonS3/20220411235546/us-east-1/index.csv">before</a>, <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonS3/20220518004158/us-east-1/index.csv">after</a>.</p>
+  <h4>Same item, new ID</h4>
+  <table>
+  <thead>
+    <tr><th scope="col">What, in AWS's words</th><th scope="col">Price</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.01 per 1,000 transitions to Intelligent Tiering</span>
+  <code>Requests-Tier4 / S3-INTTransition</code>
+  <span class="note">New ID BUS5A6KXQNHDMERS, was FH9B9232AUQXQXPE.</span>
+</th>
+
+      <td><div>$0.01 per 1,000 requests</div></td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.01 per 1,000 transitions to Standard-Infrequent Access</span>
+  <code>Requests-Tier4 / S3-SIATransition</code>
+  <span class="note">New ID JS3WNUP3WAZ96Q9X, was N86FTSPJAQKEUXBB.</span>
+</th>
+
+      <td><div>$0.01 per 1,000 requests</div></td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.01 per 1,000 transitions to One Zone-Infrequent Access</span>
+  <code>Requests-Tier4 / S3-ZIATransition</code>
+  <span class="note">New ID 7Q8ZATUMRNWEPNWW, was DYB94999PAH47Y55.</span>
+</th>
+
+      <td><div>$0.01 per 1,000 requests</div></td>
+    </tr>
+  </tbody>
+</table>
+
+</section>
+
+  <section>
+  <h3>S3, 11 April 2022</h3>
+  <p class="note">Applies from 1 April 2022.
+    AWS's own files: <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonS3/20220308213051/us-east-1/index.csv">before</a>, <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonS3/20220411235546/us-east-1/index.csv">after</a>.</p>
+  <h4>Same item, new ID</h4>
+  <table>
+  <thead>
+    <tr><th scope="col">What, in AWS's words</th><th scope="col">Price</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.01 per 1,000 transitions to Standard-Infrequent Access</span>
+  <code>USE1-Requests-Tier4 / S3-SIATransition</code>
+  <span class="note">New ID N86FTSPJAQKEUXBB, was UZS7NQWXT488DUJ7.</span>
+</th>
+
+      <td><div>$0.01 per 1,000 requests</div></td>
+    </tr>
+  </tbody>
+</table>
+
+</section>
+
+  <section>
+  <h3>CloudWatch, 25 February 2022</h3>
+  <p class="note">Applies from 1 February 2022.
+    AWS's own files: <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonCloudWatch/20211220191406/us-east-1/index.csv">before</a>, <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonCloudWatch/20220225171708/us-east-1/index.csv">after</a>.</p>
+  <h4>Same item, new ID</h4>
+  <table>
+  <thead>
+    <tr><th scope="col">What, in AWS's words</th><th scope="col">Price</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$1 per 100k RUM events</span>
+  <code>USE1-CW:RUM-events / PutRumEvents</code>
+  <span class="note">New ID XKWXEXSH2VH2P7MR, was AXPAV7PREWCUXA3D.</span>
+</th>
+
+      <td><div>$0.01 per 1,000 events</div></td>
+    </tr>
+  </tbody>
+</table>
+
+</section>
+
+  <section>
+  <h3>S3, 8 July 2021</h3>
+  <p class="note">Applies from 1 June 2021.
+    AWS's own files: <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonS3/20210430161229/us-east-1/index.csv">before</a>, <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonS3/20210708122740/us-east-1/index.csv">after</a>.</p>
+  <h4>Same item, new ID</h4>
+  <table>
+  <thead>
+    <tr><th scope="col">What, in AWS's words</th><th scope="col">Price</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.021 per GB-Mo for TimedStorage-ByteHrs:INTAAS3ObjectOverhead</span>
+  <code>TimedStorage-ByteHrs / INTAAS3ObjectOverhead</code>
+  <span class="note">New ID KU9B6GPUNV4J8TKK, was 36K6CQ69A7GPBVW2.</span>
+</th>
+
+      <td><div>$0.021 per GB-month</div></td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.021 per GB-Mo for TimedStorage-ByteHrs:INTDAAS3ObjectOverhead</span>
+  <code>TimedStorage-ByteHrs / INTDAAS3ObjectOverhead</code>
+  <span class="note">New ID UZGSR6458KAW564Q, was FWGVY6VNCBT9PRTX.</span>
+</th>
+
+      <td><div>$0.021 per GB-month</div></td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.004 per Gigabyte Month for TimedStorage-INT-AA-ByteHrs:IntelligentTieringAAStorage</span>
+  <code>TimedStorage-INT-AA-ByteHrs</code>
+  <span class="note">New ID UDS7BPFBC39U3TCH, was UZZDUVCWZDMWFATP.</span>
+</th>
+
+      <td><div>$0.004 per GB-month</div></td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.004 per Gigabyte Month for TimedStorage-INT-AA-ByteHrs:INTAAObjectOverhead</span>
+  <code>TimedStorage-INT-AA-ByteHrs / INTAAObjectOverhead</code>
+  <span class="note">New ID CRC8UP36GSCYTHBZ, was MQJ3DUR8FC74GXA8.</span>
+</th>
+
+      <td><div>$0.004 per GB-month</div></td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.00099 per Gigabyte Month for TimedStorage-INT-DAA-ByteHrs:IntelligentTieringDAAStorage</span>
+  <code>TimedStorage-INT-DAA-ByteHrs</code>
+  <span class="note">New ID 82TFRVR9729PGTNP, was NE3DBAFFM88AFEEN.</span>
+</th>
+
+      <td><div>$0.00099 per GB-month</div></td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.00099 per Gigabyte Month for TimedStorage-INT-DAA-ByteHrs:INTDAAObjectOverhead</span>
+  <code>TimedStorage-INT-DAA-ByteHrs / INTDAAObjectOverhead</code>
+  <span class="note">New ID DTFUVA4VWBP8ZQ6D, was M2NFJYC84GA4TFGK.</span>
+</th>
+
+      <td><div>$0.00099 per GB-month</div></td>
+    </tr>
+  </tbody>
+</table>
+
+</section>
+
+  <section>
+  <h3>S3, 29 March 2019</h3>
+  <p class="note">Applies from 1 March 2019.
+    AWS's own files: <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonS3/20190312224723/us-east-1/index.csv">before</a>, <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonS3/20190329180643/us-east-1/index.csv">after</a>.</p>
+  <h4>Same item, new ID</h4>
+  <table>
+  <thead>
+    <tr><th scope="col">What, in AWS's words</th><th scope="col">Price</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.0025 per GB - Bulk retrieval fee</span>
+  <code>Bulk-Retrieval-Bytes / RestoreObject</code>
+  <span class="note">New ID DJVU2QGWTTYMPVET, was 4T6ZDSMHY67B7KX7.</span>
+</th>
+
+      <td><div>$0.0025 per GB</div></td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.050 per 1,000 Glacier Requests</span>
+  <code>Requests-Tier3 / RestoreObject</code>
+  <span class="note">New ID XMSYDEX5BP3Q5UJE, was PMUT7ESY7W5QN2KZ.</span>
+</th>
+
+      <td><div>$0.05 per 1,000 requests</div></td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.050 per 1,000 Glacier Requests</span>
+  <code>Requests-Tier3 / S3-GlacierTransition</code>
+  <span class="note">New ID M2EZ4Q623R8XZ29A, was PMUT7ESY7W5QN2KZ.</span>
+</th>
+
+      <td><div>$0.05 per 1,000 requests</div></td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th scope="row">
+  <span class="title">$0.01 per GB - Standard retrieval fee</span>
+  <code>Standard-Retrieval-Bytes / RestoreObject</code>
+  <span class="note">New ID RWFBVGMQR3SY34J8, was MC3UHDJ5BVBDUC7B.</span>
+</th>
+
+      <td><div>$0.01 per GB</div></td>
+    </tr>
+  </tbody>
+</table>
+
+</section>
+
+</details>
+</main>
+
+<footer>
+  <p>Built on 24 December 2026 from 323 price list versions and
+    28,460 price rows. A week is dated by when AWS published the list, in UTC. AWS often
+    publishes a price some time after the date it applies from.</p>
+  <p>Not made or checked by AWS. If a price here differs from an AWS pricing page, the pricing page is right.
+    Prices exclude tax. For price rises and cuts across every AWS service and region, see
+    <a href="https://costpulse.io/aws-price-changes/">CostPulse</a>.</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,118 @@
+{
+ "formatVersion": "v1.0",
+ "disclaimer": "This pricing list is for informational purposes only. All prices are subject to the additional terms included in the pricing pages on http://aws.amazon.com. All Free Tier prices are also subject to the terms included at https://aws.amazon.com/free/",
+ "offerCode": "AWSGlue",
+ "version": "20261001231729",
+ "publicationDate": "2026-10-01T23:17:29Z",
+ "products": {
+  "YMZPEA6FVBTDT68S": {
+   "sku": "YMZPEA6FVBTDT68S",
+   "productFamily": "AWS Glue",
+   "attributes": {
+    "servicecode": "AWSGlue",
+    "location": "US East (N. Virginia)",
+    "locationType": "AWS Region",
+    "group": "ETL Job Run Glue 6.0+",
+    "usagetype": "USE1-ETL-DPU-Hour-Gen2",
+    "operation": "Jobrun",
+    "regionCode": "us-east-1",
+    "servicename": "AWS Glue"
+   }
+  },
+  "CXGYW3G8GS2SN9UG": {
+   "sku": "CXGYW3G8GS2SN9UG",
+   "productFamily": "AWS Glue",
+   "attributes": {
+    "servicecode": "AWSGlue",
+    "location": "US East (N. Virginia)",
+    "locationType": "AWS Region",
+    "group": "ETL Job run",
+    "usagetype": "USE1-ETL-DPU-Hour",
+    "operation": "Jobrun",
+    "regionCode": "us-east-1",
+    "servicename": "AWS Glue"
+   }
+  },
+  "DMGH3UANW8R9CYHM": {
+   "sku": "DMGH3UANW8R9CYHM",
+   "productFamily": "AWS Glue",
+   "attributes": {
+    "servicecode": "AWSGlue",
+    "location": "US East (N. Virginia)",
+    "locationType": "AWS Region",
+    "group": "ETL Flex Job Run Glue 6.0+",
+    "usagetype": "USE1-ETL-Flex-DPU-Hour-Gen2",
+    "operation": "FlexJobrun",
+    "regionCode": "us-east-1",
+    "servicename": "AWS Glue"
+   }
+  }
+ },
+ "terms": {
+  "OnDemand": {
+   "DMGH3UANW8R9CYHM": {
+    "DMGH3UANW8R9CYHM.JRTCKXETXF": {
+     "offerTermCode": "JRTCKXETXF",
+     "sku": "DMGH3UANW8R9CYHM",
+     "effectiveDate": "2026-08-01T00:00:00Z",
+     "priceDimensions": {
+      "DMGH3UANW8R9CYHM.JRTCKXETXF.6YS6EN2CT7": {
+       "rateCode": "DMGH3UANW8R9CYHM.JRTCKXETXF.6YS6EN2CT7",
+       "description": "$0.203 per Data Processing Unit-Hour for AWS Glue ETL Flex Job Run Glue 6.0+",
+       "beginRange": "0",
+       "endRange": "Inf",
+       "unit": "DPU-Hour",
+       "pricePerUnit": {
+        "USD": "0.2030000000"
+       },
+       "appliesTo": []
+      }
+     },
+     "termAttributes": {}
+    }
+   },
+   "YMZPEA6FVBTDT68S": {
+    "YMZPEA6FVBTDT68S.JRTCKXETXF": {
+     "offerTermCode": "JRTCKXETXF",
+     "sku": "YMZPEA6FVBTDT68S",
+     "effectiveDate": "2026-08-01T00:00:00Z",
+     "priceDimensions": {
+      "YMZPEA6FVBTDT68S.JRTCKXETXF.6YS6EN2CT7": {
+       "rateCode": "YMZPEA6FVBTDT68S.JRTCKXETXF.6YS6EN2CT7",
+       "description": "$0.308 per Data Processing Unit-Hour for AWS Glue ETL Job Run Glue 6.0+",
+       "beginRange": "0",
+       "endRange": "Inf",
+       "unit": "DPU-Hour",
+       "pricePerUnit": {
+        "USD": "0.3080000000"
+       },
+       "appliesTo": []
+      }
+     },
+     "termAttributes": {}
+    }
+   },
+   "CXGYW3G8GS2SN9UG": {
+    "CXGYW3G8GS2SN9UG.JRTCKXETXF": {
+     "offerTermCode": "JRTCKXETXF",
+     "sku": "CXGYW3G8GS2SN9UG",
+     "effectiveDate": "2026-08-01T00:00:00Z",
+     "priceDimensions": {
+      "CXGYW3G8GS2SN9UG.JRTCKXETXF.6YS6EN2CT7": {
+       "rateCode": "CXGYW3G8GS2SN9UG.JRTCKXETXF.6YS6EN2CT7",
+       "description": "$0.44 per Data Processing Unit-Hour for AWS Glue ETL job",
+       "beginRange": "0",
+       "endRange": "Inf",
+       "unit": "DPU-Hour",
+       "pricePerUnit": {
+        "USD": "0.4400000000"
+       },
+       "appliesTo": []
+      }
+     },
+     "termAttributes": {}
+    }
+   }
+  }
+ }
+}

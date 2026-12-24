@@ -1,0 +1,49 @@
+{
+ "formatVersion": "v1.0",
+ "disclaimer": "This pricing list is for informational purposes only. All prices are subject to the additional terms included in the pricing pages on http://aws.amazon.com. All Free Tier prices are also subject to the terms included at https://aws.amazon.com/free/",
+ "offerCode": "AmazonS3",
+ "version": "20221222191441",
+ "publicationDate": "2022-12-22T19:14:41Z",
+ "products": {
+  "PWNMYRK4GT93REV7": {
+   "sku": "PWNMYRK4GT93REV7",
+   "productFamily": "Fee",
+   "attributes": {
+    "servicecode": "AmazonS3",
+    "location": "US East (N. Virginia)",
+    "locationType": "AWS Region",
+    "feeCode": "S3-StorageLens",
+    "feeDescription": "Per object fee for objects included in Storage Lens",
+    "usagetype": "USE1-StorageLens-ObjCount",
+    "operation": "StorageLens",
+    "regionCode": "us-east-1",
+    "servicename": "Amazon Simple Storage Service"
+   }
+  }
+ },
+ "terms": {
+  "OnDemand": {
+   "PWNMYRK4GT93REV7": {
+    "PWNMYRK4GT93REV7.JRTCKXETXF": {
+     "offerTermCode": "JRTCKXETXF",
+     "sku": "PWNMYRK4GT93REV7",
+     "effectiveDate": "2022-12-01T00:00:00Z",
+     "priceDimensions": {
+      "PWNMYRK4GT93REV7.JRTCKXETXF.6YS6EN2CT7": {
+       "rateCode": "PWNMYRK4GT93REV7.JRTCKXETXF.6YS6EN2CT7",
+       "description": "$0.20 per MM objects per month for Storage Lens to US East (N. Virginia)",
+       "beginRange": "0",
+       "endRange": "Inf",
+       "unit": "Objects",
+       "pricePerUnit": {
+        "USD": "0.0000002000"
+       },
+       "appliesTo": []
+      }
+     },
+     "termAttributes": {}
+    }
+   }
+  }
+ }
+}

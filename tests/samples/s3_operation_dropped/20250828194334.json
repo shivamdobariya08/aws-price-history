@@ -1,0 +1,83 @@
+{
+ "formatVersion": "v1.0",
+ "disclaimer": "This pricing list is for informational purposes only. All prices are subject to the additional terms included in the pricing pages on http://aws.amazon.com. All Free Tier prices are also subject to the terms included at https://aws.amazon.com/free/",
+ "offerCode": "AmazonS3",
+ "version": "20250828194334",
+ "publicationDate": "2025-08-28T19:43:34Z",
+ "products": {
+  "FQZ9J7GP42RKU5WG": {
+   "sku": "FQZ9J7GP42RKU5WG",
+   "attributes": {
+    "servicecode": "AmazonS3",
+    "location": "US East (N. Virginia)",
+    "locationType": "AWS Region",
+    "group": "S3-API-Vectors-Tier1",
+    "groupDescription": "List Vectors API Requests",
+    "usagetype": "Vectors-Request-Tier1",
+    "operation": "ListVectors",
+    "regionCode": "us-east-1",
+    "servicename": "Amazon Simple Storage Service"
+   }
+  },
+  "JNH32X46CG2MSBMY": {
+   "sku": "JNH32X46CG2MSBMY",
+   "attributes": {
+    "servicecode": "AmazonS3",
+    "location": "US East (N. Virginia)",
+    "locationType": "AWS Region",
+    "group": "S3-API-Vectors-Tier2",
+    "groupDescription": "Get Vectors API Requests",
+    "usagetype": "Vectors-Request-Tier2",
+    "operation": "GetVectors",
+    "regionCode": "us-east-1",
+    "servicename": "Amazon Simple Storage Service"
+   }
+  }
+ },
+ "terms": {
+  "OnDemand": {
+   "JNH32X46CG2MSBMY": {
+    "JNH32X46CG2MSBMY.JRTCKXETXF": {
+     "offerTermCode": "JRTCKXETXF",
+     "sku": "JNH32X46CG2MSBMY",
+     "effectiveDate": "2025-08-01T00:00:00Z",
+     "priceDimensions": {
+      "JNH32X46CG2MSBMY.JRTCKXETXF.6YS6EN2CT7": {
+       "rateCode": "JNH32X46CG2MSBMY.JRTCKXETXF.6YS6EN2CT7",
+       "description": "$0.000055 per Request Get Vectors API Requests",
+       "beginRange": "0",
+       "endRange": "Inf",
+       "unit": "Requests",
+       "pricePerUnit": {
+        "USD": "0.0000550000"
+       },
+       "appliesTo": []
+      }
+     },
+     "termAttributes": {}
+    }
+   },
+   "FQZ9J7GP42RKU5WG": {
+    "FQZ9J7GP42RKU5WG.JRTCKXETXF": {
+     "offerTermCode": "JRTCKXETXF",
+     "sku": "FQZ9J7GP42RKU5WG",
+     "effectiveDate": "2025-08-01T00:00:00Z",
+     "priceDimensions": {
+      "FQZ9J7GP42RKU5WG.JRTCKXETXF.6YS6EN2CT7": {
+       "rateCode": "FQZ9J7GP42RKU5WG.JRTCKXETXF.6YS6EN2CT7",
+       "description": "$0.000055 per Request List Vectors API Requests",
+       "beginRange": "0",
+       "endRange": "Inf",
+       "unit": "Requests",
+       "pricePerUnit": {
+        "USD": "0.0000550000"
+       },
+       "appliesTo": []
+      }
+     },
+     "termAttributes": {}
+    }
+   }
+  }
+ }
+}

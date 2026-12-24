@@ -1,0 +1,72 @@
+{
+ "formatVersion": "v1.0",
+ "disclaimer": "This pricing list is for informational purposes only. All prices are subject to the additional terms included in the pricing pages on http://aws.amazon.com. All Free Tier prices are also subject to the terms included at https://aws.amazon.com/free/",
+ "offerCode": "AmazonCloudWatch",
+ "version": "20200427222258",
+ "publicationDate": "2020-04-27T22:22:58Z",
+ "products": {
+  "FCH8WPMWVXA4B6VM": {
+   "sku": "FCH8WPMWVXA4B6VM",
+   "productFamily": "Bundle",
+   "attributes": {
+    "servicecode": "AmazonCloudWatch",
+    "location": "Any",
+    "locationType": "AWS Region",
+    "group": "CW-MonthlyFree-Alarm",
+    "groupDescription": "Monthly free usage of alarms",
+    "usagetype": "Global-CW:AlarmMonitorUsage",
+    "operation": "",
+    "servicename": "AmazonCloudWatch"
+   }
+  }
+ },
+ "terms": {
+  "OnDemand": {
+   "FCH8WPMWVXA4B6VM": {
+    "FCH8WPMWVXA4B6VM.A429C66SYZ": {
+     "offerTermCode": "A429C66SYZ",
+     "sku": "FCH8WPMWVXA4B6VM",
+     "effectiveDate": "2020-04-01T00:00:00Z",
+     "priceDimensions": {
+      "FCH8WPMWVXA4B6VM.A429C66SYZ.DGNP37V5JW": {
+       "rateCode": "FCH8WPMWVXA4B6VM.A429C66SYZ.DGNP37V5JW",
+       "description": "Global",
+       "beginRange": "0",
+       "endRange": "10",
+       "unit": "Alarms",
+       "pricePerUnit": {
+        "USD": "0.0000000000"
+       },
+       "appliesTo": [
+        "UXRHCNMUCGV73M7Q",
+        "GDMKAEDCSYJAKBZQ",
+        "28VSMYRVQXUWCTMA",
+        "KHXSGTZMMGBPGXCK",
+        "RMVZFCS654FAQEU4",
+        "ERS2PGV5BX4XH4WQ",
+        "XR2MH4YW2VKGCB7S",
+        "MBFPHE42AKJWSCZH",
+        "SJTFAZNHSW2WVZB2",
+        "2BEDYVXZZ2HP3NDC",
+        "H7K9WCM7G7GJWU8G",
+        "VJ934U28PCG8EKRA",
+        "VU6CBY3UVQ6KVEAN",
+        "9FZA8ZKS9CGQBUTK",
+        "EVETVUGEN3MUTMXM",
+        "FBMB6TVC844YGZ3J",
+        "PRDBYUGVEHFG9C2J",
+        "8JFRJZU4SGUUHYGZ",
+        "XWA5C8TQDRYG6RN7",
+        "3MF6FXCJU86TGGBQ",
+        "6635AWWTXTJVSCUQ"
+       ]
+      }
+     },
+     "termAttributes": {
+      "Restriction": "Limited SKU Usage"
+     }
+    }
+   }
+  }
+ }
+}
